@@ -1,49 +1,97 @@
 {
-  "generated": "2026-11-29T18:57:05.123Z",
-  "date": "Sunday, November 29, 2026",
+  "generated": "2026-11-30T23:49:20.536Z",
+  "date": "Monday, November 30, 2026",
   "storyCount": 25,
   "feedsChecked": 7,
   "feedsSucceeded": 7,
   "stories": [
     {
-      "title": "Israeli politician vows to build Jewish temple at Al-Aqsa",
-      "summary": "Israeli politician Moshe Feiglin vowed to build a Jewish temple at Al-Aqsa Mosque in occupied East Jerusalem.",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/israeli-politician-vows-to-build-jewish-temple-at-al-aqsa?traffic_source=rss",
+      "title": "Former Syrian general wanted for crimes against humanity arrested in Lebanon",
+      "summary": "Bassam al-Hassan, a former Syrian general wanted for crimes against humanity and involved in the kidnapping of missing American journalist Austin Tice, has been arrested in Lebanon.",
+      "source": "NPR World",
+      "link": "https://www.npr.org/2026/11/30/nx-s1-6058220/syria-general-hassan-arrest-austin-tice",
       "importance": "medium",
-      "pubDate": "Sun, 29 Nov 2026 17:20:51 +0000"
+      "pubDate": "Mon, 30 Nov 2026 15:46:16 -0500"
     },
     {
-      "title": "Jerusalem Daily: Netanyahu offers to rotate Israeli premiership",
-      "summary": "Israeli caretaker Prime Minister Benjamin Netanyahu has proposed a rotating premiership with his rival Gadi Eisenkot.",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/jerusalem-daily-netanyahu-offers-to-rotate-israeli-premiership?traffic_source=rss",
+      "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
+      "summary": "Bassam al-Hassan oversaw Syria's chemical weapons programme and was a senior adviser to ousted President Bashar al-Assad.",
+      "source": "BBC Middle East",
+      "link": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&amp;at_campaign=rss",
       "importance": "medium",
-      "pubDate": "Sun, 29 Nov 2026 17:10:25 +0000"
+      "pubDate": "Mon, 30 Nov 2026 19:37:09 GMT"
     },
     {
-      "title": "Why the families of Mexico’s disappeared search its prisons for answers",
-      "summary": "Advocates say some 130,000 people have gone missing in Mexico over the last 20 years. Can closure be achieved?",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/longform/2026/11/29/why-the-families-of-mexicos-disappeared-search-its-prisons-for-answers?traffic_source=rss",
+      "title": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
+      "summary": "Christian Saunders also says that a pilot project to allow a so-called International Stabilisation Force into Gaza could work if done properly.",
+      "source": "BBC Middle East",
+      "link": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&amp;at_campaign=rss",
       "importance": "medium",
-      "pubDate": "Sun, 29 Nov 2026 16:45:48 +0000"
+      "pubDate": "Mon, 30 Nov 2026 18:41:40 GMT"
     },
     {
-      "title": "Israeli settlers assault Spanish journalist as troops stand by",
-      "summary": "Video published by Telecinco shows a reporter pushed into a wall by a settler in Jericho as Israeli soldiers look on.",
+      "title": "Can Eisenkot break Israel’s political deadlock?",
+      "summary": "The prime minister-designate faces a December 6 deadline to form a coalition.",
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/11/29/israeli-settlers-assault-spanish-journalist-as-troops-stand-by?traffic_source=rss",
+      "link": "https://www.aljazeera.com/video/inside-story/2026/11/30/can-eisenkot-break-israels-political-deadlock?traffic_source=rss",
       "importance": "medium",
-      "pubDate": "Sun, 29 Nov 2026 15:58:52 +0000"
+      "pubDate": "Mon, 30 Nov 2026 18:30:09 +0000"
     },
     {
-      "title": "Argentina loses bid to stop Falkland oil drilling",
-      "summary": "An international tribunal has refused Argentina’s request to stop a US-Israeli oil drilling project.",
+      "title": "French court finds MEP Rima Hassan guilty of glorifying ‘terrorism’",
+      "summary": "Paris court hands down six-month suspended prison sentence over social media post on 1972 airport attack in Israel.",
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/argentina-loses-bid-to-stop-falkland-oil-drilling?traffic_source=rss",
+      "link": "https://www.aljazeera.com/news/2026/11/30/french-court-finds-mep-rima-hassan-guilty-of-glorifying-terrorism?traffic_source=rss",
       "importance": "medium",
-      "pubDate": "Sun, 29 Nov 2026 15:30:13 +0000"
+      "pubDate": "Mon, 30 Nov 2026 18:19:46 +0000"
+    },
+    {
+      "title": "Board of Peace officials due to brief Trump on Gaza stabilization force",
+      "summary": "Board of Peace envoy Mladenov says Israel has approved an initial deployment of the International Stabilization Force.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/11/30/kosovo-albania-and-morocco-sign-onto-board-of-peace-gaza-force?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Mon, 30 Nov 2026 18:13:33 +0000"
+    },
+    {
+      "title": "Israeli opposition leader Bennett ‘visited UAE’ amid government talks",
+      "summary": "Together leader Naftali Bennet left Abu Dhabi with understanding UAE could back a unity gov't with Israeli PM Netanyahu.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/11/30/israeli-opposition-leader-bennett-visited-uae-amid-government-talks-report?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Mon, 30 Nov 2026 17:44:09 +0000"
+    },
+    {
+      "title": "Did Netanyahu avoid clearing the International Stabilization Force?",
+      "summary": "Al Jazeera spoke to Israeli analyst Yariv Oppenheimer who questioned the timing of Israel's approval of the ISF.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/did-netanyahu-avoid-clearing-international-stabilization-force?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Mon, 30 Nov 2026 17:14:24 +0000"
+    },
+    {
+      "title": "Lebanon detains Syrian general wanted over 2013 Ghouta chemical attacks",
+      "summary": "Lebanon says it has arrested former Syrian military commander Bassam al-Hassan following a French judicial request.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/lebanon-detains-syrian-general-wanted-over-2013-ghouta-chemical-attacks-2?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Mon, 30 Nov 2026 16:49:35 +0000"
+    },
+    {
+      "title": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
+      "summary": "<p>Guardian investigation reveals undeclared UAE strikes targeting Islamic State from an airbase shared with the US, which appear to have caused the deaths of innocent people</p><p>The US and the United Arab Emirates (UAE) appear to be coordinating an intensive campaign of drone “<a href=\"https://ww",
+      "source": "The Guardian — Middle East",
+      "link": "https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state",
+      "importance": "medium",
+      "pubDate": "Mon, 30 Nov 2026 05:00:30 GMT"
+    },
+    {
+      "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+      "summary": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
+      "source": "BBC Middle East",
+      "link": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&amp;at_campaign=rss",
+      "importance": "medium",
+      "pubDate": "Sun, 29 Nov 2026 21:25:49 GMT"
     },
     {
       "title": "Eisenkot appears to reject Netanyahu’s push for unity government deal",
@@ -54,50 +102,18 @@
       "pubDate": "Sun, 29 Nov 2026 14:58:55 GMT"
     },
     {
-      "title": "Iran’s currency hits grim new milestone of 3 million rials to the dollar",
-      "summary": "The Iranian government has printed money to plug budget holes, amid economic crisis.",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/economy/2026/11/29/irans-currency-hits-new-grim-milestone-of-3-million-rials-to-the-dollar?traffic_source=rss",
+      "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
+      "summary": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
+      "source": "BBC Middle East",
+      "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&amp;at_campaign=rss",
       "importance": "medium",
-      "pubDate": "Sun, 29 Nov 2026 13:45:06 +0000"
+      "pubDate": "Sun, 29 Nov 2026 14:47:03 GMT"
     },
     {
-      "title": "‘War can end tomorrow’: Saudi-led coalition urges Houthis to join UN plan",
-      "summary": "Saudi-led coalition spokesman Turki al-Maliki says the 'best solution is the political solution'.",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/11/29/war-can-end-tomorrow-saudi-led-coalition-urges-houthis-to-join-un-plan?traffic_source=rss",
-      "importance": "medium",
-      "pubDate": "Sun, 29 Nov 2026 13:40:35 +0000"
-    },
-    {
-      "title": "Eisenkot, Netanyahu hold talks: Can they agree on a unity government?",
-      "summary": "The talks come a month after October 27 elections left neither political bloc with majority to form government.",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/11/29/eisenkot-netanyahu-hold-talks-can-they-agree-on-a-unity-government?traffic_source=rss",
-      "importance": "medium",
-      "pubDate": "Sun, 29 Nov 2026 13:26:13 +0000"
-    },
-    {
-      "title": "As Houthis advance on Aden, another aid lifeline for Yemen is at risk",
-      "summary": "Aden, the government's interim capital and Yemen's aid hub, could be the next front line.",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/11/29/as-houthis-advance-on-aden-another-aid-lifeline-for-yemen-is-at-risk?traffic_source=rss",
-      "importance": "medium",
-      "pubDate": "Sun, 29 Nov 2026 13:12:25 +0000"
-    },
-    {
-      "title": "Flames rise from burning ship near Strait of Hormuz",
-      "summary": "Videos posted online show flames rising from a burning ship off the coast of Oman, near the Strait of Hormuz.",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/flames-rise-from-burning-ship-near-strait-of-hormuz?traffic_source=rss",
-      "importance": "medium",
-      "pubDate": "Sun, 29 Nov 2026 12:55:00 +0000"
-    },
-    {
-      "title": "Israel's Netanyahu and Eisenkot met to discuss forming 'national unity government'",
-      "summary": "A joint statement by their parties Sunday said they had discussed \"the formation of a national unity government,\" with \"both sides seeking to bridge the substantial differences between them.\"",
+      "title": "Israel's Netanyahu and Eisenkot end unity government talks without agreement",
+      "summary": "Israeli Prime Minister Benjamin Netanyahu had said he was willing to share power with opposition leader Gadi Eisenkot. But a two-hour meeting on Sunday ended without an agreement.",
       "source": "NPR World",
-      "link": "https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
+      "link": "https://www.npr.org/2026/11/29/nx-s1-6057115/netanyahu-eisenkot-meet-to-discuss-forming-unity-government",
       "importance": "medium",
       "pubDate": "Sun, 29 Nov 2026 06:46:08 -0500"
     },
@@ -188,22 +204,6 @@
       "link": "https://www.theguardian.com/world/2026/nov/26/israel-officially-sanctions-torture-palestinian-prisoners-confessions-report",
       "importance": "medium",
       "pubDate": "Thu, 26 Nov 2026 10:00:52 GMT"
-    },
-    {
-      "title": "‘She was so not regretful about killing her husband’: the Iranian film that shines a light on blood money and retributive justice",
-      "summary": "<p>The co-director of An Eye for an Eye, Tanaz Eshaghian, reveals how she came to make a documentary about a woman facing the threat of execution from her husband’s family – as sanctioned by sharia law</p><p>“Even though I was raised here,” says the Iranian-American film-maker Tanaz Eshaghian from h",
-      "source": "The Guardian — Middle East",
-      "link": "https://www.theguardian.com/film/2026/nov/26/an-eye-for-an-eye-tanaz-eshaghian",
-      "importance": "medium",
-      "pubDate": "Thu, 26 Nov 2026 08:00:50 GMT"
-    },
-    {
-      "title": "Desperate appeals from women on death row in Iran after protests",
-      "summary": "Female protesters and dissidents are being sentenced to death in numbers not seen for decades, a rights group says.",
-      "source": "BBC Middle East",
-      "link": "https://www.bbc.co.uk/news/articles/cm8x0ve4yd7wo?at_medium=RSS&amp;at_campaign=rss",
-      "importance": "medium",
-      "pubDate": "Thu, 26 Nov 2026 06:01:58 GMT"
     }
   ]
 }
