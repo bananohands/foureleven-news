@@ -1,10 +1,194 @@
 {
-  "generated": "2026-11-30T23:49:20.536Z",
-  "date": "Monday, November 30, 2026",
+  "generated": "2026-12-02T08:21:12.518Z",
+  "date": "Wednesday, December 2, 2026",
   "storyCount": 25,
   "feedsChecked": 7,
   "feedsSucceeded": 7,
   "stories": [
+    {
+      "title": "Gaza storm live: Enclave facing worsening humanitarian situation",
+      "summary": "A winter storm deepens Gaza's crisis, leaving displaced families struggling with tents amid relentless war impacts.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/2/gaza-storm-live-enclave-facing-worsening-humanitarian-situation?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Wed, 02 Dec 2026 07:42:12 +0000"
+    },
+    {
+      "title": "Everyone can break the Middle East, but who can rebuild it?",
+      "summary": "The forces that broke the old regional order are also preventing a new one from emerging.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/opinions/2026/12/2/everyone-can-break-the-middle-east-but-who-can-rebuild-it?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Wed, 02 Dec 2026 07:07:44 +0000"
+    },
+    {
+      "title": "Israeli forces launch West Bank settlements operation after church attacks",
+      "summary": "The operation targeting 'flashpoints of violence' comes a day after Israeli settlers attacked two Christian churches.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/2/israeli-forces-launch-operation-targeting-six-illegal-west-bank-settlements?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Wed, 02 Dec 2026 06:28:31 +0000"
+    },
+    {
+      "title": "Trump’s Operation Economic Outcast at 100 days: How much has Iran suffered?",
+      "summary": "Iran's currency has hit an all-time low while people struggle to cope with the rising cost of basic goods.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/2/trumps-operation-economic-outcast-at-100-days-how-much-has-iran-suffered?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Wed, 02 Dec 2026 06:02:06 +0000"
+    },
+    {
+      "title": "Israeli landfill closure fuels environmental crisis in occupied West Bank",
+      "summary": "Waste piled up for three weeks across Palestinian towns near Jerusalem, forcing residents to burn or bury rubbish.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/2/israeli-landfill-closure-fuels-environmental-crisis-in-occupied-west-bank?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Wed, 02 Dec 2026 05:52:42 +0000"
+    },
+    {
+      "title": "Iran threatens Gulf oil exports as Trump says he’s not looking for a deal",
+      "summary": "Iran's parliament speaker warns of retaliation unless the US lifts its blockade of Iranian ports.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Wed, 02 Dec 2026 04:44:15 +0000"
+    },
+    {
+      "title": "Paraguay arrests former first lady in Ueno bank collapse inquiry",
+      "summary": "Former Paraguayan first lady Leticia Ocampos has been arrested on suspicion of money laundering and illicit enrichment.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/2/paraguay-arrests-former-first-lady-in-ueno-bank-collapse-inquiry?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Wed, 02 Dec 2026 04:28:06 +0000"
+    },
+    {
+      "title": "The hospital bombed in a ceasefire – podcast",
+      "summary": "<p>General director <strong>Ahmed al-Fara </strong>and volunteer<strong> </strong>surgeon<strong> Goher Rahbour </strong>talk about the devastating impact of an Israeli airstrike on Nasser hospital in southern Gaza</p><p>It was the early hours of 12 November, and<strong> Goher Rahbour </strong>could",
+      "source": "The Guardian — Middle East",
+      "link": "https://www.theguardian.com/news/audio/2026/dec/02/the-hospital-bombed-in-a-ceasefire-podcast",
+      "importance": "medium",
+      "pubDate": "Wed, 02 Dec 2026 03:00:18 GMT"
+    },
+    {
+      "title": "Lebanese soldier killed during Hezbollah protests",
+      "summary": "A Lebanese soldier was killed amid protests against the government’s decision to prosecute 13 people.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/2/lebanese-soldier-killed-during-hezbollah-protests?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Wed, 02 Dec 2026 01:53:44 +0000"
+    },
+    {
+      "title": "Keeping a car on the road in Gaza has become an extraordinary challenge",
+      "summary": "After more than three years of war, keeping a car on the road in Gaza has become an extraordinary challenge and cost, with drivers turning to cooking oil for fuel and hay to keep their tires inflated.",
+      "source": "NPR World",
+      "link": "https://www.npr.org/2026/12/01/nx-s1-6057132/keeping-a-car-on-the-road-in-gaza-has-become-an-extraordinary-challenge",
+      "importance": "medium",
+      "pubDate": "Tue, 01 Dec 2026 19:01:48 -0500"
+    },
+    {
+      "title": "Trump hails talks with Eisenkot as Israeli opposition leader closes in on coalition deal",
+      "summary": "<p>US president says he’s on ‘same wavelength’ as Gadi Eisenkot, who moves closer to replacing Netanyahu as PM</p><p>Donald Trump said he and Gadi Eisenkot were “on the same wavelength” during their first direct talks as the Israeli opposition leader grew close to sealing a coalition and replacing B",
+      "source": "The Guardian — Middle East",
+      "link": "https://www.theguardian.com/world/2026/dec/01/trump-says-he-and-eisenkot-on-same-wavelength-after-first-direct-talks",
+      "importance": "medium",
+      "pubDate": "Tue, 01 Dec 2026 19:30:34 GMT"
+    },
+    {
+      "title": "Inside a West Bank church set on fire by Israeli extremists",
+      "summary": "Two churches have been damaged in arson attacks, with attackers leaving graffiti that reads 'religious war'.",
+      "source": "BBC Middle East",
+      "link": "https://www.bbc.co.uk/news/videos/cx62pljm88y2o?at_medium=RSS&amp;at_campaign=rss",
+      "importance": "medium",
+      "pubDate": "Tue, 01 Dec 2026 19:05:05 GMT"
+    },
+    {
+      "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
+      "summary": "Israel rejects the report as biased, saying the message from the UN human rights office is that “terrorism pays”.",
+      "source": "BBC Middle East",
+      "link": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&amp;at_campaign=rss",
+      "importance": "medium",
+      "pubDate": "Tue, 01 Dec 2026 17:47:29 GMT"
+    },
+    {
+      "title": "Israeli settlers attack Palestinian church in occupied West Bank – video",
+      "summary": "<p>CCTV footage shows three Israeli militants setting fire to a car outside a church in the village of Aboud in the occupied West Bank on Tuesday. A local priest, Rimon Haddad, said he scared off the assailants after they tried to enter the church in the middle of the night. Two other attacks, again",
+      "source": "The Guardian — Middle East",
+      "link": "https://www.theguardian.com/world/video/2026/dec/01/israeli-settlers-attack-palestinian-church-in-occupied-west-bank-video",
+      "importance": "medium",
+      "pubDate": "Tue, 01 Dec 2026 17:34:27 GMT"
+    },
+    {
+      "title": "Israeli militants burn nativity scene in ‘acts of terrorism’ at West Bank churches",
+      "summary": "<p>Italy considering joining boycott on settler goods, as attacks draw rare condemnation from across Israeli political spectrum</p><p>Israeli militants have attacked two Palestinian churches and a monastery in the occupied West Bank, burning a nativity scene and altar, setting fire to a priest’s car",
+      "source": "The Guardian — Middle East",
+      "link": "https://www.theguardian.com/world/2026/dec/01/israeli-militants-set-fire-churches-west-bank-acts-terrorism",
+      "importance": "medium",
+      "pubDate": "Tue, 01 Dec 2026 14:14:49 GMT"
+    },
+    {
+      "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
+      "summary": "Two churches are damaged, one heavily, with attackers leaving graffiti saying \"holy war\".",
+      "source": "BBC Middle East",
+      "link": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&amp;at_campaign=rss",
+      "importance": "medium",
+      "pubDate": "Tue, 01 Dec 2026 13:46:27 GMT"
+    },
+    {
+      "title": "Houthi strike on Saudi Arabia reportedly kills 60 Yemeni soldiers",
+      "summary": "<p>Another 150 soldiers reported to be injured in attack across border on soil of Yemen’s main sponsor</p><p>An overnight Houthi missile attack across the Saudi border has reportedly killed 60 Yemeni soldiers and injured another 150 in what, if confirmed, would be a grievous blow to the Yemeni gover",
+      "source": "The Guardian — Middle East",
+      "link": "https://www.theguardian.com/world/2026/dec/01/houthi-strike-saudi-arabia-reportedly-kills-yemeni-soldiers",
+      "importance": "medium",
+      "pubDate": "Tue, 01 Dec 2026 12:40:28 GMT"
+    },
+    {
+      "title": "UK charity that donated to illegal Israeli settlement shuts after Guardian report",
+      "summary": "<p>Friends of Yeshivat Shavei Hevron had sent nearly £200,000 to Israeli school in Palestinian city of Hebron in West Bank</p><p>A British charity has stopped operating after the Guardian <a href=\"https://www.theguardian.com/world/2026/jul/06/british-charity-friends-of-yeshivat-shavei-illegal-settle",
+      "source": "The Guardian — Middle East",
+      "link": "https://www.theguardian.com/world/2026/dec/01/uk-charity-shuts-friends-of-yeshivat-shavei-hevron-illegal-israeli-settlement-school",
+      "importance": "medium",
+      "pubDate": "Tue, 01 Dec 2026 12:07:01 GMT"
+    },
+    {
+      "title": "UN group accuses Israel of crimes against humanity in Lebanon",
+      "summary": "<p>Human rights body cites forcible transfer and intentional killing of civilians, as it also accuses Hezbollah of war crimes</p><p>The UN human rights body has said that it has “reasonable grounds” to believe Israel has committed crimes against humanity and war crimes in Lebanon since the beginning",
+      "source": "The Guardian — Middle East",
+      "link": "https://www.theguardian.com/world/2026/dec/01/israel-crimes-against-humanity-lebanon-hezbollah-un-report-human-rights",
+      "importance": "medium",
+      "pubDate": "Tue, 01 Dec 2026 11:33:37 GMT"
+    },
+    {
+      "title": "Israel attacked the hospital in Gaza where I volunteered. I mourn my dead colleague | Christos Georgalas",
+      "summary": "<p>One day before my deployment, I was denied entry. Did that denial save my life? </p><p>A buzz on my phone at 12.30am Gaza/Athens time on 12 November. I wake up and look at the screen. Two photos, side by side on my WhatsApp. In the first, Dr Rizk Abu Shaaira and I stand outside the operating room",
+      "source": "The Guardian — Middle East",
+      "link": "https://www.theguardian.com/world/commentisfree/2026/dec/01/israel-gaza-hospital-attack-mourn-dead-colleague",
+      "importance": "medium",
+      "pubDate": "Tue, 01 Dec 2026 11:00:52 GMT"
+    },
+    {
+      "title": "The U.N. says it believes Israel may have committed crimes against humanity in Lebanon",
+      "summary": "The U.N. human rights office says it has turned up \"reasonable grounds to believe\" that Israel committed war crimes and crimes against humanity in its conduct of the war in Lebanon since March.",
+      "source": "NPR World",
+      "link": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon",
+      "importance": "medium",
+      "pubDate": "Tue, 01 Dec 2026 05:38:36 -0500"
+    },
+    {
+      "title": "Israel has destroyed or damaged 98% of schools in Gaza, says Israeli rights group",
+      "summary": "<p>Education reduced to informal lessons in tents exposed to unexploded bombs, missiles, military attacks and disease, with 327 children killed during ‘ceasefire’, says B’Tselem<br></p><p>Israel’s demolition of schools, killing of teachers and students, and continued imposition of conditions that ma",
+      "source": "The Guardian — Middle East",
+      "link": "https://www.theguardian.com/global-development/2026/dec/01/israel-gaza-schools-children-btselem-human-rights-genocide",
+      "importance": "medium",
+      "pubDate": "Tue, 01 Dec 2026 09:00:18 GMT"
+    },
+    {
+      "title": "The retired Israeli generals protecting Palestinians from West Bank settler attacks",
+      "summary": "They are trying to prevent attacks on Palestinians harvesting olives after a surge in settler violence this year.",
+      "source": "BBC Middle East",
+      "link": "https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&amp;at_campaign=rss",
+      "importance": "medium",
+      "pubDate": "Tue, 01 Dec 2026 06:12:20 GMT"
+    },
     {
       "title": "Former Syrian general wanted for crimes against humanity arrested in Lebanon",
       "summary": "Bassam al-Hassan, a former Syrian general wanted for crimes against humanity and involved in the kidnapping of missing American journalist Austin Tice, has been arrested in Lebanon.",
@@ -20,190 +204,6 @@
       "link": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&amp;at_campaign=rss",
       "importance": "medium",
       "pubDate": "Mon, 30 Nov 2026 19:37:09 GMT"
-    },
-    {
-      "title": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
-      "summary": "Christian Saunders also says that a pilot project to allow a so-called International Stabilisation Force into Gaza could work if done properly.",
-      "source": "BBC Middle East",
-      "link": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&amp;at_campaign=rss",
-      "importance": "medium",
-      "pubDate": "Mon, 30 Nov 2026 18:41:40 GMT"
-    },
-    {
-      "title": "Can Eisenkot break Israel’s political deadlock?",
-      "summary": "The prime minister-designate faces a December 6 deadline to form a coalition.",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/inside-story/2026/11/30/can-eisenkot-break-israels-political-deadlock?traffic_source=rss",
-      "importance": "medium",
-      "pubDate": "Mon, 30 Nov 2026 18:30:09 +0000"
-    },
-    {
-      "title": "French court finds MEP Rima Hassan guilty of glorifying ‘terrorism’",
-      "summary": "Paris court hands down six-month suspended prison sentence over social media post on 1972 airport attack in Israel.",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/11/30/french-court-finds-mep-rima-hassan-guilty-of-glorifying-terrorism?traffic_source=rss",
-      "importance": "medium",
-      "pubDate": "Mon, 30 Nov 2026 18:19:46 +0000"
-    },
-    {
-      "title": "Board of Peace officials due to brief Trump on Gaza stabilization force",
-      "summary": "Board of Peace envoy Mladenov says Israel has approved an initial deployment of the International Stabilization Force.",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/11/30/kosovo-albania-and-morocco-sign-onto-board-of-peace-gaza-force?traffic_source=rss",
-      "importance": "medium",
-      "pubDate": "Mon, 30 Nov 2026 18:13:33 +0000"
-    },
-    {
-      "title": "Israeli opposition leader Bennett ‘visited UAE’ amid government talks",
-      "summary": "Together leader Naftali Bennet left Abu Dhabi with understanding UAE could back a unity gov't with Israeli PM Netanyahu.",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/11/30/israeli-opposition-leader-bennett-visited-uae-amid-government-talks-report?traffic_source=rss",
-      "importance": "medium",
-      "pubDate": "Mon, 30 Nov 2026 17:44:09 +0000"
-    },
-    {
-      "title": "Did Netanyahu avoid clearing the International Stabilization Force?",
-      "summary": "Al Jazeera spoke to Israeli analyst Yariv Oppenheimer who questioned the timing of Israel's approval of the ISF.",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/did-netanyahu-avoid-clearing-international-stabilization-force?traffic_source=rss",
-      "importance": "medium",
-      "pubDate": "Mon, 30 Nov 2026 17:14:24 +0000"
-    },
-    {
-      "title": "Lebanon detains Syrian general wanted over 2013 Ghouta chemical attacks",
-      "summary": "Lebanon says it has arrested former Syrian military commander Bassam al-Hassan following a French judicial request.",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/lebanon-detains-syrian-general-wanted-over-2013-ghouta-chemical-attacks-2?traffic_source=rss",
-      "importance": "medium",
-      "pubDate": "Mon, 30 Nov 2026 16:49:35 +0000"
-    },
-    {
-      "title": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
-      "summary": "<p>Guardian investigation reveals undeclared UAE strikes targeting Islamic State from an airbase shared with the US, which appear to have caused the deaths of innocent people</p><p>The US and the United Arab Emirates (UAE) appear to be coordinating an intensive campaign of drone “<a href=\"https://ww",
-      "source": "The Guardian — Middle East",
-      "link": "https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state",
-      "importance": "medium",
-      "pubDate": "Mon, 30 Nov 2026 05:00:30 GMT"
-    },
-    {
-      "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
-      "summary": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
-      "source": "BBC Middle East",
-      "link": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&amp;at_campaign=rss",
-      "importance": "medium",
-      "pubDate": "Sun, 29 Nov 2026 21:25:49 GMT"
-    },
-    {
-      "title": "Eisenkot appears to reject Netanyahu’s push for unity government deal",
-      "summary": "<p>Likud leader Netanyahu, who is fighting for political survival, had offered to rotate top job with main rival</p><p>Gadi Eisenkot, the former general who hopes to become Israel’s next prime minister, appears to have distanced himself from forming a unity government with Benjamin Netanyahu followi",
-      "source": "The Guardian — Middle East",
-      "link": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
-      "importance": "medium",
-      "pubDate": "Sun, 29 Nov 2026 14:58:55 GMT"
-    },
-    {
-      "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
-      "summary": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
-      "source": "BBC Middle East",
-      "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&amp;at_campaign=rss",
-      "importance": "medium",
-      "pubDate": "Sun, 29 Nov 2026 14:47:03 GMT"
-    },
-    {
-      "title": "Israel's Netanyahu and Eisenkot end unity government talks without agreement",
-      "summary": "Israeli Prime Minister Benjamin Netanyahu had said he was willing to share power with opposition leader Gadi Eisenkot. But a two-hour meeting on Sunday ended without an agreement.",
-      "source": "NPR World",
-      "link": "https://www.npr.org/2026/11/29/nx-s1-6057115/netanyahu-eisenkot-meet-to-discuss-forming-unity-government",
-      "importance": "medium",
-      "pubDate": "Sun, 29 Nov 2026 06:46:08 -0500"
-    },
-    {
-      "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
-      "summary": "Pakistan's military announced Sunday that it will send troops to help strengthen Saudi Arabia's defenses amid relentless attacks by Yemen's Iran-backed Houthi rebels.",
-      "source": "NPR World",
-      "link": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
-      "importance": "medium",
-      "pubDate": "Sun, 29 Nov 2026 06:29:44 -0500"
-    },
-    {
-      "title": "Costa Rica bars UN rapporteur on Palestinian territories from entering the country",
-      "summary": "<p>Francesca Albanese, leading critic of Israeli abuses in Gaza and West Bank, barred on ‘national security grounds’</p><p>Costa Rica has barred entry to the UN special rapporteur on the Israel-occupied Palestinian territories, Francesca Albanese, earning the ire of the UN human rights chief.</p><p>",
-      "source": "The Guardian — Middle East",
-      "link": "https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories",
-      "importance": "medium",
-      "pubDate": "Sat, 28 Nov 2026 18:44:41 GMT"
-    },
-    {
-      "title": "Two Médecins Sans Frontières staff killed by Israeli strike in Gaza, charity says",
-      "summary": "<p>MSF and head of WHO denounce attack on Gaza City clinic as Israel claims security guards were members of Hamas</p><p>Israeli forces have bombed a clinic run by Médecins Sans Frontières in Gaza City, killing two of its staff members, the organisation has said.</p><p>MSF said Israel had directly st",
-      "source": "The Guardian — Middle East",
-      "link": "https://www.theguardian.com/world/2026/nov/28/medecins-sans-frontieres-staff-killed-gaza-israeli-strike",
-      "importance": "medium",
-      "pubDate": "Sat, 28 Nov 2026 12:14:49 GMT"
-    },
-    {
-      "title": "Palestinian tells of ‘devastating’ struggle after being made redundant by EU in Gaza",
-      "summary": "<p>Mohammad Baraka unable to access redundancy pay for almost 20 years’ service as family’s situation becomes ‘increasingly desperate’</p><p>A Palestinian man who worked for the EU in Gaza has told of a “devastating” struggle to survive after he was made redundant by bosses in Brussels.</p><p>He was",
-      "source": "The Guardian — Middle East",
-      "link": "https://www.theguardian.com/world/2026/nov/28/mohammad-baraka-palestinian-eu-gaza-redundancy-pay-access",
-      "importance": "medium",
-      "pubDate": "Sat, 28 Nov 2026 06:00:34 GMT"
-    },
-    {
-      "title": "Momentous decision looms after judges call for Netanyahu charges to be dropped",
-      "summary": "<p>Dropping of corruption charges against Israeli PM after unusual intervention could set damaging precedent</p><p>The Israeli judges presiding over Benjamin Netanyahu’s corruption trial have called on prosecutors to end proceedings, a highly unusual intervention that leaves the attorney general fac",
-      "source": "The Guardian — Middle East",
-      "link": "https://www.theguardian.com/world/2026/nov/27/israeli-justice-system-judges-call-drop-netanyahu-charges",
-      "importance": "medium",
-      "pubDate": "Fri, 27 Nov 2026 10:48:29 GMT"
-    },
-    {
-      "title": "Inside Saudi Arabia, Houthi attacks test kingdom's image of security",
-      "summary": "Despite the strikes, markets and restaurants in Riyadh remain busy as residents express trust in the government to protect them.",
-      "source": "BBC Middle East",
-      "link": "https://www.bbc.co.uk/news/articles/c6ly7jgv7jzdo?at_medium=RSS&amp;at_campaign=rss",
-      "importance": "medium",
-      "pubDate": "Fri, 27 Nov 2026 06:04:51 GMT"
-    },
-    {
-      "title": "‘Systematic assault’: paramedics blocked and attacked by Israeli settlers and soldiers in West Bank",
-      "summary": "<p>Human rights groups report increasing attacks on Palestinian healthcare workers</p><p>Yousef Diriyeh and his son Hadi, both paramedics in the occupied West Bank, were lifting a wounded young woman into their ambulance when they heard shots crack and bullets whistle past their heads.</p><p>Less th",
-      "source": "The Guardian — Middle East",
-      "link": "https://www.theguardian.com/world/2026/nov/27/paramedics-blocked-attacked-by-settlers-west-bank",
-      "importance": "medium",
-      "pubDate": "Fri, 27 Nov 2026 06:00:57 GMT"
-    },
-    {
-      "title": "Two Italians killed in strike in Kuwait, as Iran denies responsibility",
-      "summary": "The pair were technicians for German company Rheinmetall, according to Italy's foreign ministry.",
-      "source": "BBC Middle East",
-      "link": "https://www.bbc.co.uk/news/articles/c39w9y5dx4k5o?at_medium=RSS&amp;at_campaign=rss",
-      "importance": "medium",
-      "pubDate": "Thu, 26 Nov 2026 21:17:53 GMT"
-    },
-    {
-      "title": "Israeli strikes kill 16 schoolchildren so far this month, Gaza ministry says",
-      "summary": "<p>Statement follows death of sisters, aged 15 and 13, in airstrike on residential apartment in Gaza City</p><p>Israeli strikes have killed at least 16 schoolchildren in Gaza since the start of November, as young people across the territory face intensifying bombardment and a struggle to find food, ",
-      "source": "The Guardian — Middle East",
-      "link": "https://www.theguardian.com/world/2026/nov/26/gaza-ministry-schoolchildren-killed-this-month-israel-strikes",
-      "importance": "medium",
-      "pubDate": "Thu, 26 Nov 2026 20:33:07 GMT"
-    },
-    {
-      "title": "Hamas political official and wife among eight Palestinians killed in Israeli strikes on Gaza",
-      "summary": "The killings are the latest from a series of near daily attacks by Israel against what it says are Hamas targets.",
-      "source": "BBC Middle East",
-      "link": "https://www.bbc.co.uk/news/articles/cqvg2n4mzl1jo?at_medium=RSS&amp;at_campaign=rss",
-      "importance": "medium",
-      "pubDate": "Thu, 26 Nov 2026 10:14:08 GMT"
-    },
-    {
-      "title": "Israel ‘officially sanctions’ torture of Palestinian prisoners to extract confessions, report concludes",
-      "summary": "<p>Public Committee Against Torture in Israel examined 42 complaints against Shin Bet interrogators over past decade</p><p>Israel has institutionalised the use of torture to extract confessions from Palestinian prisoners, sometimes documenting abuse in official records or granting advanced approval ",
-      "source": "The Guardian — Middle East",
-      "link": "https://www.theguardian.com/world/2026/nov/26/israel-officially-sanctions-torture-palestinian-prisoners-confessions-report",
-      "importance": "medium",
-      "pubDate": "Thu, 26 Nov 2026 10:00:52 GMT"
     }
   ]
 }
