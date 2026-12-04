@@ -1,33 +1,169 @@
 {
-  "generated": "2026-12-03T13:00:45.646Z",
-  "date": "Thursday, December 3, 2026",
+  "generated": "2026-12-04T19:30:50.321Z",
+  "date": "Friday, December 4, 2026",
   "storyCount": 25,
   "feedsChecked": 7,
   "feedsSucceeded": 7,
   "stories": [
     {
-      "title": "UNRWA chief says agency fired 70 Gaza workers over risk of Israeli attacks",
-      "summary": "UNRWA’s acting commissioner-general Christian Saunders says there was strong reason to believe they would be targeted.",
+      "title": "Why is Jared Kushner suing over a book about his Middle East dealings?",
+      "summary": "Trump’s son-in-law is suing an author and his publisher over claims that Gulf leaders gave him access to at least $2bn.",
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/3/unrwa-chief-says-agency-fired-70-gaza-workers-over-risk-of-israeli-attacks?traffic_source=rss",
+      "link": "https://www.aljazeera.com/news/2026/12/4/why-is-jared-kushner-suing-over-a-book-about-his-middle-east-dealings?traffic_source=rss",
       "importance": "medium",
-      "pubDate": "Thu, 03 Dec 2026 12:47:07 +0000"
+      "pubDate": "Fri, 04 Dec 2026 19:28:06 +0000"
     },
     {
-      "title": "Bennett’s party dumps him: What it means for Eisenkot, Israel gov’t talks",
-      "summary": "Bennett's veto leaves Eisenkot with shrinking options to unseat Netanyahu",
+      "title": "What is Sarov, and why is it central to Russia’s nuclear weapons programme?",
+      "summary": "Sarov, a closed Russian city, remains shrouded in secrecy following a deadly blast at its nuclear research facility.",
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/3/bennetts-party-dumps-him-what-it-means-for-eisenkot-israel-govt-talks?traffic_source=rss",
+      "link": "https://www.aljazeera.com/news/2026/12/4/what-is-sarov-and-why-is-it-central-to-russias-nuclear-weapons-programme?traffic_source=rss",
       "importance": "medium",
-      "pubDate": "Thu, 03 Dec 2026 12:31:55 +0000"
+      "pubDate": "Fri, 04 Dec 2026 18:47:22 +0000"
     },
     {
-      "title": "Mother grieves drowned child amid flooding in Gaza",
-      "summary": "A Palestinian child has drowned amid severe flooding in Gaza.",
+      "title": "Jerusalem Daily: Newborn dies of cold in Gaza",
+      "summary": "A newborn dies from the cold in a Gaza tent as the international stabilisation force prepares to deploy.",
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/3/mother-grieves-drowned-child-amid-flooding-in-gaza?traffic_source=rss",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/jerusalem-daily-newborn-dies-of-cold-in-gaza?traffic_source=rss",
       "importance": "medium",
-      "pubDate": "Thu, 03 Dec 2026 12:08:55 +0000"
+      "pubDate": "Fri, 04 Dec 2026 18:12:02 +0000"
+    },
+    {
+      "title": "Ukraine’s Western allies vow tougher clampdown on Russia’s ‘shadow fleet’",
+      "summary": "Statement after Paris meeting says countries to impose stricter inspections, sanctions, interdictions on oil tankers.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/4/ukraines-western-allies-vow-tougher-clampdown-on-russias-shadow-fleet?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Fri, 04 Dec 2026 18:00:30 +0000"
+    },
+    {
+      "title": "Israeli army kills six people near southern Syria buffer zone",
+      "summary": "Syrian news agency reports that the government is investigating armed group suspected of trying to enter zone.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/4/israeli-army-kills-at-least-four-people-near-southern-syria-buffer-zone?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Fri, 04 Dec 2026 17:37:57 +0000"
+    },
+    {
+      "title": "Gallery’s Gaza disclaimer ‘outrageous and unnecessary’, says Nan Goldin",
+      "summary": "<p>Artist condemns decision to place notice beside her film at Hayward Gallery exhibition in London</p><p>Nan Goldin has described the Southbank Centre’s decision to place a political disclaimer beside her film about Gaza in her new exhibition at the Hayward Gallery as “outrageous and unnecessary”.<",
+      "source": "The Guardian — Middle East",
+      "link": "https://www.theguardian.com/artanddesign/2026/dec/04/disclaimer-about-gaza-film-hayward-gallery-nan-goldin-southbank-centre",
+      "importance": "medium",
+      "pubDate": "Fri, 04 Dec 2026 17:11:00 GMT"
+    },
+    {
+      "title": "Beirut protests intensify as Hezbollah weapons case referred to court",
+      "summary": "Beirut protests intensify as Hezbollah weapons case referred to court",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/beirut-protests-intensify-as-hezbollah-weapons-case-referred-to-court?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Fri, 04 Dec 2026 16:59:17 +0000"
+    },
+    {
+      "title": "Benjamin Netanyahu, the man who finally may be leaving power in Israel",
+      "summary": "Haunted by October 7, the Gaza war and domestic division, Israel's longest-serving leader faces his toughest reckoning.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/4/benjamin-netanyahu-the-man-who-finally-may-be-leaving-power-in-israel?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Fri, 04 Dec 2026 16:16:53 +0000"
+    },
+    {
+      "title": "Eisenkot’s party insists Netanyahu must go as Israeli PM offers concessions",
+      "summary": "Yashar leader Gadi Eisenkot hints he's close to forming a gov't without Netanyahu, says he'll have 'good news' in days.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/4/eisenkots-party-insists-netanyahu-must-go-as-israeli-pm-offers-concessions?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Fri, 04 Dec 2026 15:55:12 +0000"
+    },
+    {
+      "title": "Israel’s Eisenkot races to form government before Sunday deadline",
+      "summary": "<p>Yashar leader has made deals with Arab and ultra-Orthodox parties for unlikely coalition needed to unseat Netanyahu</p><p>The Israeli prime ministerial hopeful Gadi Eisenkot has met the president as he races to shore up political alliances before a Sunday deadline to form a coalition government.<",
+      "source": "The Guardian — Middle East",
+      "link": "https://www.theguardian.com/world/2026/dec/04/israel-eisenkot-races-to-form-government-before-sunday-deadline",
+      "importance": "medium",
+      "pubDate": "Fri, 04 Dec 2026 15:04:53 GMT"
+    },
+    {
+      "title": "US-backed ‘peacekeeping force’ to enter Gaza: What are the risks?",
+      "summary": "Analyst say the ISF's mandate is unclear and risks facilitating 'the West Bankinisation of Gaza'.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/4/us-backed-peacekeeping-force-to-enter-gaza-what-are-the-risks?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Fri, 04 Dec 2026 14:06:02 +0000"
+    },
+    {
+      "title": "Thousands rally in Iraq as Shia cleric al-Sadr calls for prayers for reform",
+      "summary": "Influential religious leader offers support to PM al-Zaidi as his anticorruption push sows tension.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/4/huge-crowd-answers-leader-sadrs-call-to-pray-for-reform-in-baghdad?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Fri, 04 Dec 2026 13:05:17 +0000"
+    },
+    {
+      "title": "Grenade attack injures three soldiers in Lebanon amid Hezbollah protests",
+      "summary": "Incident is the latest in a series as confrontation grows between Iran-backed Hezbollah and Lebanese army.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/4/grenade-attack-injures-lebanese-soldiers-amid-hezbollah-protests?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Fri, 04 Dec 2026 12:38:40 +0000"
+    },
+    {
+      "title": "Senators call for subpoenas of Nvidia's board. And, Gulf war could expand after recent strikes",
+      "summary": "Unsatisfied with Nvidia CEO Jensen Huang's testimony, senators have decided to ramp up investigations into what the company knew. And, the Iran war could expand after Syrian officers were killed.",
+      "source": "NPR World",
+      "link": "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war",
+      "importance": "medium",
+      "pubDate": "Fri, 04 Dec 2026 06:40:42 -0500"
+    },
+    {
+      "title": "They left Iraq for a better life. They died on the front lines of Russia's war",
+      "summary": "Lured by the promise of big paychecks, or tricked by recruiters, Iraqis seeking a better life abroad find themselves fighting, and dying, on the front lines of Russia's war on Ukraine.",
+      "source": "NPR World",
+      "link": "https://www.npr.org/2026/12/04/nx-s1-6060506/iraq-russia-ukraine-war-mercenaries",
+      "importance": "medium",
+      "pubDate": "Fri, 04 Dec 2026 05:00:00 -0500"
+    },
+    {
+      "title": "US plans to send 500 international troops to Gaza – with no winter relief for Palestinians",
+      "summary": "<p>Maj Gen Jasper Jeffers describes vague mission to ‘establish security and control and facilitate demilitarisation’ </p><p>The US military has announced possible plans to deploy 500 international troops to Israeli-controlled areas of Gaza by late January, with a vague and limited mandate that offe",
+      "source": "The Guardian — Middle East",
+      "link": "https://www.theguardian.com/world/2026/dec/03/us-military-plan-international-troops-gaza-security-demilitarisation-jasper-jeffers",
+      "importance": "medium",
+      "pubDate": "Thu, 03 Dec 2026 20:06:58 GMT"
+    },
+    {
+      "title": "A checkpoint stop, explosives and street protests: are Hezbollah and Lebanese state on a collision course?",
+      "summary": "<p>Fallout from seizure of explosives destined for Hezbollah militants is first real test of government’s vow to restore monopoly on violence</p><p>In early October, a grey Dodge Caravan approached a Lebanese army checkpoint at the crossroads of the Bekaa valley and Mount Lebanon. The soldiers at th",
+      "source": "The Guardian — Middle East",
+      "link": "https://www.theguardian.com/world/2026/dec/03/lebanon-government-hezbollah-clashes-arms-shipment-israel",
+      "importance": "medium",
+      "pubDate": "Thu, 03 Dec 2026 19:22:03 GMT"
+    },
+    {
+      "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+      "summary": "Syrian officials tell Reuters news agency they were killed in a strike by Yemen's Houthis, who say they attacked two Saudi bases.",
+      "source": "BBC Middle East",
+      "link": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&amp;at_campaign=rss",
+      "importance": "medium",
+      "pubDate": "Thu, 03 Dec 2026 19:10:57 GMT"
+    },
+    {
+      "title": "Boy drowns and thousands displaced in Gaza as heavy rain causes more flooding",
+      "summary": "The boy's family say he drowned in an agricultural pond, as heavy rains and strong winds lash Gaza for the second time in a month.",
+      "source": "BBC Middle East",
+      "link": "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero?at_medium=RSS&amp;at_campaign=rss",
+      "importance": "medium",
+      "pubDate": "Thu, 03 Dec 2026 14:52:17 GMT"
+    },
+    {
+      "title": "Race to form new Israeli governing coalition hit by ultimatum",
+      "summary": "Naftali Bennett says he will not join a government that relies on an Arab party's support and set tough conditions for ultra-Orthodox Jewish parties to join.",
+      "source": "BBC Middle East",
+      "link": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro?at_medium=RSS&amp;at_campaign=rss",
+      "importance": "medium",
+      "pubDate": "Thu, 03 Dec 2026 13:51:18 GMT"
     },
     {
       "title": "Gaza documentary NAZA to stream on the Guardian for free on 7 December",
@@ -38,44 +174,12 @@
       "pubDate": "Thu, 03 Dec 2026 11:02:37 GMT"
     },
     {
-      "title": "Can Iran break the US economic blockade using the regional ECO group?",
-      "summary": "Iran eyes stronger economic ties with neighbours via ECO to offset maritime trade disruptions caused by US restrictions.",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/3/can-iran-break-the-us-economic-blockade-using-the-regional-eco-group?traffic_source=rss",
-      "importance": "medium",
-      "pubDate": "Thu, 03 Dec 2026 10:46:53 +0000"
-    },
-    {
-      "title": "Five-year-old boy drowns in Gaza as winter storm floods worsen",
-      "summary": "Thousands of tents have been flooded, forcing families to flee their shelters as harsh weather continues.",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/3/five-year-old-boy-drowns-in-gaza-as-winter-storm-floods-worsen?traffic_source=rss",
-      "importance": "medium",
-      "pubDate": "Thu, 03 Dec 2026 09:21:16 +0000"
-    },
-    {
       "title": "Unrwa fired 70 Gaza staff over fears of Israeli targeting, head of agency says",
       "summary": "<p>UN relief agency’s acting commissioner general says workers were dismissed because their presence could endanger others</p><p>The head of the UN relief agency for Palestinians sacked 70 employees in Gaza because he believed they were on an Israeli hitlist and their presence could endanger other s",
       "source": "The Guardian — Middle East",
       "link": "https://www.theguardian.com/world/2026/dec/02/unrwa-sacked-gaza-staff-israeli-hitlist-safety-fears",
       "importance": "medium",
       "pubDate": "Thu, 03 Dec 2026 08:59:58 GMT"
-    },
-    {
-      "title": "Six Israeli MPs defect from Bennett’s party, enter talks with Eisenkot",
-      "summary": "MPs will continue talks with Gadi Eisenkot independently after Bennett threatened to veto a new minority government.",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/3/six-israeli-mps-defect-from-bennetts-party-enter-talks-with-eisenkot?traffic_source=rss",
-      "importance": "medium",
-      "pubDate": "Thu, 03 Dec 2026 08:23:55 +0000"
-    },
-    {
-      "title": "Jailed Lebanese Sunni scholar may soon walk free",
-      "summary": "Sunni preacher's potential release highlights longstanding grievances and Lebanon's shifting balance of power.",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/3/ahmed-al-assir-lebanons-most-notorious-prisoner-to-be-released?traffic_source=rss",
-      "importance": "medium",
-      "pubDate": "Thu, 03 Dec 2026 08:09:44 +0000"
     },
     {
       "title": "Four injured by shrapnel in Riyadh as intercepted Houthi missile hits office tower",
@@ -100,110 +204,6 @@
       "link": "https://www.theguardian.com/media/2026/dec/02/bbc-announces-independent-review-israel-palestine-lebanon-conflict",
       "importance": "medium",
       "pubDate": "Wed, 02 Dec 2026 18:06:56 GMT"
-    },
-    {
-      "title": "UAE exits Sudan alliance as it hopes UK will lift veto on UN secretary general candidate",
-      "summary": "<p>Abu Dhabi’s withdrawal from Quad is apparent attempt to prove its commitment to a ceasefire and civilian rule in Sudan</p><p>The United Arab Emirates has withdrawn from a diplomatic alliance in an apparent attempt to prove it is committed to a ceasefire and civilian rule in Sudan. The surprise in",
-      "source": "The Guardian — Middle East",
-      "link": "https://www.theguardian.com/world/2026/dec/02/uae-exits-sudan-quad-alliance-uk-veto-lana-nusseibeh-un-secretary-general",
-      "importance": "medium",
-      "pubDate": "Wed, 02 Dec 2026 16:56:00 GMT"
-    },
-    {
-      "title": "Gadi Eisenkot faces a historic choice in Israel: accept the support of Arab parties, or risk losing everything | Hassan Jabareen",
-      "summary": "<p>The opposition leader has until 6 December to form a coalition – and unseat Netanyahu. That he is wavering shows how deeply prejudice is embedded</p><p>With the 6 December deadline for forming a government in Israel fast approaching, the camp of Gadi Eisenkot, the leader of the bloc <a href=\"http",
-      "source": "The Guardian — Middle East",
-      "link": "https://www.theguardian.com/commentisfree/2026/dec/02/gadi-eisenkot-historic-choice-israel-arab-parties-government",
-      "importance": "medium",
-      "pubDate": "Wed, 02 Dec 2026 16:37:10 GMT"
-    },
-    {
-      "title": "Iran’s leaders vow to break US naval blockade as government braces for protests",
-      "summary": "<p>Regime nervous about unrest at anniversary of January’s fatal protests amid strait of Hormuz stalemate </p><p>Iran’s leaders have vowed to break the US naval blockade in the strait of Hormuz as the government braces itself for possible street protests triggered by the anniversary of the 2026 upri",
-      "source": "The Guardian — Middle East",
-      "link": "https://www.theguardian.com/world/2026/dec/02/iran-leaders-us-naval-blockade-hormuz-anniversary-protests",
-      "importance": "medium",
-      "pubDate": "Wed, 02 Dec 2026 16:12:06 GMT"
-    },
-    {
-      "title": "EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea",
-      "summary": "Analysis of shipping data by BBC Verify shows the tanker also has longstanding links with Iran.",
-      "source": "BBC Middle East",
-      "link": "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo?at_medium=RSS&amp;at_campaign=rss",
-      "importance": "medium",
-      "pubDate": "Wed, 02 Dec 2026 13:50:57 GMT"
-    },
-    {
-      "title": "NAZA: how and where to watch the Guardian’s acclaimed Gaza documentary",
-      "summary": "<p>Film features testimony from 24 Israeli officials involved in surveillance and remote killing of Palestinian civilians</p><ul><li><p><a href=\"https://www.theguardian.com/film/2026/dec/02/gaza-documentary-naza-stream-on-guardian-for-free-7-december\">Gaza documentary NAZA to stream on the Guardian ",
-      "source": "The Guardian — Middle East",
-      "link": "https://www.theguardian.com/global/2026/nov/12/naza-how-where-to-watch-gaza-film-documentary",
-      "importance": "medium",
-      "pubDate": "Wed, 02 Dec 2026 10:00:58 GMT"
-    },
-    {
-      "title": "The hospital bombed in a ceasefire – podcast",
-      "summary": "<p>General director <strong>Ahmed al-Fara </strong>and volunteer<strong> </strong>surgeon<strong> Goher Rahbour </strong>talk about the devastating impact of an Israeli airstrike on Nasser hospital in southern Gaza</p><p>It was the early hours of 12 November, and<strong> Goher Rahbour </strong>could",
-      "source": "The Guardian — Middle East",
-      "link": "https://www.theguardian.com/news/audio/2026/dec/02/the-hospital-bombed-in-a-ceasefire-podcast",
-      "importance": "medium",
-      "pubDate": "Wed, 02 Dec 2026 03:00:18 GMT"
-    },
-    {
-      "title": "Keeping a car on the road in Gaza has become an extraordinary challenge",
-      "summary": "After more than three years of war, keeping a car on the road in Gaza has become an extraordinary challenge and cost, with drivers turning to cooking oil for fuel and hay to keep their tires inflated.",
-      "source": "NPR World",
-      "link": "https://www.npr.org/2026/12/01/nx-s1-6057132/keeping-a-car-on-the-road-in-gaza-has-become-an-extraordinary-challenge",
-      "importance": "medium",
-      "pubDate": "Tue, 01 Dec 2026 19:01:48 -0500"
-    },
-    {
-      "title": "Trump hails talks with Eisenkot as Israeli opposition leader closes in on coalition deal",
-      "summary": "<p>US president says he’s on ‘same wavelength’ as Gadi Eisenkot, who moves closer to replacing Netanyahu as PM</p><p>Donald Trump said he and Gadi Eisenkot were “on the same wavelength” during their first direct talks as the Israeli opposition leader grew close to sealing a coalition and replacing B",
-      "source": "The Guardian — Middle East",
-      "link": "https://www.theguardian.com/world/2026/dec/01/trump-says-he-and-eisenkot-on-same-wavelength-after-first-direct-talks",
-      "importance": "medium",
-      "pubDate": "Tue, 01 Dec 2026 19:30:34 GMT"
-    },
-    {
-      "title": "Inside a West Bank church set on fire by Israeli extremists",
-      "summary": "Two churches have been damaged in arson attacks, with attackers leaving graffiti that reads 'religious war'.",
-      "source": "BBC Middle East",
-      "link": "https://www.bbc.co.uk/news/videos/cx62pljm88y2o?at_medium=RSS&amp;at_campaign=rss",
-      "importance": "medium",
-      "pubDate": "Tue, 01 Dec 2026 19:05:05 GMT"
-    },
-    {
-      "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
-      "summary": "Israel rejects the report as biased, saying the message from the UN human rights office is that “terrorism pays”.",
-      "source": "BBC Middle East",
-      "link": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&amp;at_campaign=rss",
-      "importance": "medium",
-      "pubDate": "Tue, 01 Dec 2026 17:47:29 GMT"
-    },
-    {
-      "title": "Israeli settlers attack Palestinian church in occupied West Bank – video",
-      "summary": "<p>CCTV footage shows three Israeli militants setting fire to a car outside a church in the village of Aboud in the occupied West Bank on Tuesday. A local priest, Rimon Haddad, said he scared off the assailants after they tried to enter the church in the middle of the night. Two other attacks, again",
-      "source": "The Guardian — Middle East",
-      "link": "https://www.theguardian.com/world/video/2026/dec/01/israeli-settlers-attack-palestinian-church-in-occupied-west-bank-video",
-      "importance": "medium",
-      "pubDate": "Tue, 01 Dec 2026 17:34:27 GMT"
-    },
-    {
-      "title": "Israeli militants burn nativity scene in ‘acts of terrorism’ at West Bank churches",
-      "summary": "<p>Italy considering joining boycott on settler goods, as attacks draw rare condemnation from across Israeli political spectrum</p><p>Israeli militants have attacked two Palestinian churches and a monastery in the occupied West Bank, burning a nativity scene and altar, setting fire to a priest’s car",
-      "source": "The Guardian — Middle East",
-      "link": "https://www.theguardian.com/world/2026/dec/01/israeli-militants-set-fire-churches-west-bank-acts-terrorism",
-      "importance": "medium",
-      "pubDate": "Tue, 01 Dec 2026 14:14:49 GMT"
-    },
-    {
-      "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
-      "summary": "Two churches are damaged, one heavily, with attackers leaving graffiti saying \"holy war\".",
-      "source": "BBC Middle East",
-      "link": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&amp;at_campaign=rss",
-      "importance": "medium",
-      "pubDate": "Tue, 01 Dec 2026 13:46:27 GMT"
     }
   ]
 }
