@@ -1,17 +1,145 @@
 {
-  "generated": "2026-12-05T19:00:04.129Z",
-  "date": "Saturday, December 5, 2026",
+  "generated": "2026-12-06T18:58:19.322Z",
+  "date": "Sunday, December 6, 2026",
   "storyCount": 25,
   "feedsChecked": 7,
   "feedsSucceeded": 7,
   "stories": [
     {
-      "title": "Hezbollah chief vows political campaign to defend group’s ‘existence’",
-      "summary": "Naim Qassem criticises government after explosives case referred to Judicial Council, says protests will continue.",
+      "title": "Iran grants women motorcycle licences, requires hijab",
+      "summary": "Female officers and instructors to train and test women for new licenses.",
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups?traffic_source=rss",
+      "link": "https://www.aljazeera.com/news/2026/12/6/iran-grants-women-motorcycle-licences-requires-hijab?traffic_source=rss",
       "importance": "medium",
-      "pubDate": "Sat, 05 Dec 2026 17:15:37 +0000"
+      "pubDate": "Sun, 06 Dec 2026 18:00:11 +0000"
+    },
+    {
+      "title": "The Guardian view on Lebanon: the devastation of Israel’s spring attacks persists – and fresh threats loom | Editorial",
+      "summary": "<p>The UN peacekeeping mission to the country is coming to an end. Renewal is desperately needed</p><p></p><p>The shocking scale and scope of Israel’s spring pummelling of Lebanon <a href=\"https://www.theguardian.com/news/audio/2026/mar/24/israel-second-front-hezbollah-lebanon-war-podcast?googsrc=ai",
+      "source": "The Guardian — Middle East",
+      "link": "https://www.theguardian.com/commentisfree/2026/dec/06/the-guardian-view-on-lebanon-the-devastation-of-israels-spring-attacks-persists-and-fresh-threats-loom",
+      "importance": "medium",
+      "pubDate": "Sun, 06 Dec 2026 17:30:00 GMT"
+    },
+    {
+      "title": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+      "summary": "A skyscraper in Saudi Arabia's capital was hit Sunday by Iran-backed Houthis based in neighboring Yemen, in the latest high-profile attack by the rebels in the most recent front in the Iran war.",
+      "source": "NPR World",
+      "link": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
+      "importance": "medium",
+      "pubDate": "Sun, 06 Dec 2026 12:13:38 -0500"
+    },
+    {
+      "title": "Iran’s ski resort where you can hit the slopes before work",
+      "summary": "Just a 40-minute cable car ride from Tehran, skiers are hitting the slopes nearly 4,000 metres above sea level.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/irans-ski-resort-where-you-can-hit-the-slopes-before-work?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Sun, 06 Dec 2026 16:40:45 +0000"
+    },
+    {
+      "title": "Qatar’s PM says partnership with US can’t justify Iranian attacks",
+      "summary": "Qatar’s Prime Minister and Foreign Minister said that “having a partnership” with the US can’t justify Iranian attacks.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-says-partnership-with-us-cant-justify-iranian-attacks?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Sun, 06 Dec 2026 16:35:09 +0000"
+    },
+    {
+      "title": "Jerusalem Daily: Eisenkot poised to announce government",
+      "summary": "Gadi Eisenkot seeks to replace Benjamin Netanyahu, but still needs Knesset support to begin governing.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/jerusalem-daily-eisenkot-poised-to-announce-government?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Sun, 06 Dec 2026 16:06:46 +0000"
+    },
+    {
+      "title": "Iran’s FM: Blockade and sanctions are cost to pay for our sovereignty",
+      "summary": "Iranian Foreign Minister Abbas Araghchi tells Al Jazeera the region cannot continue in a state of neither war nor peace.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/6/irans-fm-blockade-and-sanctions-are-cost-to-pay-for-our-sovereignty?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Sun, 06 Dec 2026 15:49:09 +0000"
+    },
+    {
+      "title": "Gulf mediators urge US Democrats not to let Iran think pressure is lifting",
+      "summary": "<p>There is anxiety that US divisions may reassure Tehran’s hardliners as blockade makes oil exports impossible</p><p>Gulf mediators have urged US Democrats not to oppose the Iran war in a way that allows Tehran to believe internal political divisions in Washington are lifting the pressure to reach ",
+      "source": "The Guardian — Middle East",
+      "link": "https://www.theguardian.com/world/2026/dec/06/gulf-mediators-us-democrats-iran-pressure",
+      "importance": "medium",
+      "pubDate": "Sun, 06 Dec 2026 15:40:50 GMT"
+    },
+    {
+      "title": "Israeli strike kills Hamas military chief in Gaza",
+      "summary": "The strike comes as the Trump administration's Board of Peace attempts to advance a plan for Hamas to disarm and Israeli forces to withdraw from the territory.",
+      "source": "NPR World",
+      "link": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
+      "importance": "medium",
+      "pubDate": "Sun, 06 Dec 2026 09:55:35 -0500"
+    },
+    {
+      "title": "Former envoy to Yemen says US should be more involved",
+      "summary": "Former US envoy to Yemen says the US should ‘play a more vigorous role’ in resolving the crisis.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/former-envoy-to-yemen-says-us-should-be-more-involved?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Sun, 06 Dec 2026 14:03:59 +0000"
+    },
+    {
+      "title": "What brought down the US F-16 over Hormuz: Iran or friendly fire?",
+      "summary": "Iran first claimed it shot the jet down, then blamed US friendly fire. Washington says it is investigating the cause.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/6/what-brought-down-the-us-f-16-over-hormuz-iran-or-friendly-fire?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Sun, 06 Dec 2026 13:40:49 +0000"
+    },
+    {
+      "title": "Israeli ultra-Orthodox leaders discuss joining Eisenkot coalition as deadline looms",
+      "summary": "<p>Chief rival to Netanyahu has vowed to form emergency minority government if negotiations prove unsuccessful</p><p>Israeli ultra-Orthodox leaders are considering backing a government led by prime ministerial hopeful Gadi Eisenkot as the chief rival to Benjamin Netanyahu races to meet a self-impose",
+      "source": "The Guardian — Middle East",
+      "link": "https://www.theguardian.com/world/2026/dec/06/israeli-ultra-orthodox-leaders-meet-eisenkot-for-coalition-talks-before-sunday-deadline",
+      "importance": "medium",
+      "pubDate": "Sun, 06 Dec 2026 13:22:16 GMT"
+    },
+    {
+      "title": "Lebanon on edge as Hezbollah continues ‘existential’ protests",
+      "summary": "Analysts say Hezbollah views the protests as existential but the security situation is not out of control.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/features/2026/12/6/existential-protests-continue-in-beirut-over-hezbollah-explosives-case?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Sun, 06 Dec 2026 13:08:52 +0000"
+    },
+    {
+      "title": "Israel kills fifth Hamas commander, highlighting Gaza’s ‘ceasefire trap’",
+      "summary": "Nafez Sabih's assassination exposes how Israel uses Gaza 'truce' to hunt Hamas leaders and sway domestic politics.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/6/israel-kills-fifth-hamas-chief-highlighting-gazas-ceasefire-trap-zone?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Sun, 06 Dec 2026 13:05:38 +0000"
+    },
+    {
+      "title": "Hamas military chief killed in overnight Gaza strike",
+      "summary": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+      "source": "BBC Middle East",
+      "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&amp;at_campaign=rss",
+      "importance": "medium",
+      "pubDate": "Sun, 06 Dec 2026 12:17:02 GMT"
+    },
+    {
+      "title": "‘No one feels safe’: doctors at one of Gaza’s last hospitals speak out after deadly attack",
+      "summary": "<p>British surgeon Goher Rahbour was among those working at Nasser hospital, which serves half of the territory’s population, when an Israeli airstrike hit in November</p><p>In the early hours of 12 November, Dr Goher Rahbour, a British doctor two weeks into a volunteer mission in Gaza, was in a res",
+      "source": "The Guardian — Middle East",
+      "link": "https://www.theguardian.com/global-development/2026/dec/06/gaza-israel-missile-airstrike-nasser-hospital-doctors",
+      "importance": "medium",
+      "pubDate": "Sun, 06 Dec 2026 06:00:47 GMT"
+    },
+    {
+      "title": "UK’s Israel sanctions will not work, pro-Palestinian experts warn Ed Miliband",
+      "summary": "<p>Foreign secretary urged to bring in general ban on financing of settlements instead of sanctions on individual entities </p><p>The UK’s flagship plans to deter Israeli settlement expansion in the West Bank will not have the intended impact and need to be redrafted, pro-Palestinian sanctions exper",
+      "source": "The Guardian — Middle East",
+      "link": "https://www.theguardian.com/politics/2026/dec/06/uk-israeli-settlement-sanctions-pro-palestinian-experts-ed-miliband",
+      "importance": "medium",
+      "pubDate": "Sun, 06 Dec 2026 06:00:46 GMT"
     },
     {
       "title": "Iran may reopen strait of Hormuz if US accepts its nuclear rights, says UN secretary general",
@@ -20,70 +148,6 @@
       "link": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general",
       "importance": "medium",
       "pubDate": "Sat, 05 Dec 2026 16:23:16 GMT"
-    },
-    {
-      "title": "Iran can’t hit US soil, but it can bomb US bases: Araghchi at Doha Forum",
-      "summary": "Iranian Foreign Minister Abbas Araghchi says Iran targets US bases in neighbouring nations as it cannot strike US soil.",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/iran-cant-hit-us-soil-but-it-can-bomb-us-bases-araghchi-at-doha-forum?traffic_source=rss",
-      "importance": "medium",
-      "pubDate": "Sat, 05 Dec 2026 15:33:49 +0000"
-    },
-    {
-      "title": "Iran’s Araghchi says US war goals have failed, urges negotiated solution",
-      "summary": "Foreign minister says Tehran has the right to defend itself by carrying out strikes on US targets in the region.",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/5/irans-araghchi-says-us-war-goals-have-failed-urges-negotiated-solution?traffic_source=rss",
-      "importance": "medium",
-      "pubDate": "Sat, 05 Dec 2026 15:20:01 +0000"
-    },
-    {
-      "title": "How are ships getting through Bab al-Mandeb despite Houthi threat?",
-      "summary": "Shipping through the Bab al-Mandeb strait at its highest point since December 2023 despite continued conflict in Yemen",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/5/how-are-ships-getting-through-bab-al-mandeb-despite-houthi-threat?traffic_source=rss",
-      "importance": "medium",
-      "pubDate": "Sat, 05 Dec 2026 14:15:48 +0000"
-    },
-    {
-      "title": "Jerusalem Daily: 22,000 tents flooded in Gaza",
-      "summary": "Winter storms have left thousands of tents uninhabitable in Gaza, with nearly a million Palestinians at risk of flooding",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/jerusalem-daily-22000-tents-flooded-in-gaza?traffic_source=rss",
-      "importance": "medium",
-      "pubDate": "Sat, 05 Dec 2026 14:15:20 +0000"
-    },
-    {
-      "title": "Iran’s influenza outbreak could be deadlier this winter as US siege bites",
-      "summary": "Shortage of vaccines and medication worsens Influenza outbreak.",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/economy/2026/12/5/irans-influenza-outbreak-could-be-deadlier-this-winter-as-us-siege-bites?traffic_source=rss",
-      "importance": "medium",
-      "pubDate": "Sat, 05 Dec 2026 12:50:14 +0000"
-    },
-    {
-      "title": "Saudi-led coalition launches response as Houthis threaten Riyadh",
-      "summary": "Houthis warn airlines over Saudi airspace as coalition air raids hit the Yemeni capital, Sanaa.",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition?traffic_source=rss",
-      "importance": "medium",
-      "pubDate": "Sat, 05 Dec 2026 12:31:31 +0000"
-    },
-    {
-      "title": "US F-16 aircraft downed near Hormuz: What happened and how?",
-      "summary": "Conflicting reports emerge as US F-16 jet crashes near Iranian waters.",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how?traffic_source=rss",
-      "importance": "medium",
-      "pubDate": "Sat, 05 Dec 2026 11:29:30 +0000"
-    },
-    {
-      "title": "Qatar PM calls for dialogue ‘to save lives’ in Middle East and beyond",
-      "summary": "Heads of government and ministers meet in Doha to discuss cooperation and reducing reliance on Washington in diplomacy.",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/5/qatar-pm-calls-for-dialogue-to-save-lives-in-middle-east-and-beyond?traffic_source=rss",
-      "importance": "medium",
-      "pubDate": "Sat, 05 Dec 2026 11:11:23 +0000"
     },
     {
       "title": "Gallery’s Gaza disclaimer ‘outrageous and unnecessary’, says Nan Goldin",
@@ -100,22 +164,6 @@
       "link": "https://www.theguardian.com/world/2026/dec/04/israel-eisenkot-races-to-form-government-before-sunday-deadline",
       "importance": "medium",
       "pubDate": "Fri, 04 Dec 2026 15:04:53 GMT"
-    },
-    {
-      "title": "Senators call for subpoenas of Nvidia's board. And, Gulf war could expand after recent strikes",
-      "summary": "Unsatisfied with Nvidia CEO Jensen Huang's testimony, senators have decided to ramp up investigations into what the company knew. And, the Iran war could expand after Syrian officers were killed.",
-      "source": "NPR World",
-      "link": "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war",
-      "importance": "medium",
-      "pubDate": "Fri, 04 Dec 2026 06:40:42 -0500"
-    },
-    {
-      "title": "They left Iraq for a better life. They died on the front lines of Russia's war",
-      "summary": "Lured by the promise of big paychecks, or tricked by recruiters, Iraqis seeking a better life abroad find themselves fighting, and dying, on the front lines of Russia's war on Ukraine.",
-      "source": "NPR World",
-      "link": "https://www.npr.org/2026/12/04/nx-s1-6060506/iraq-russia-ukraine-war-mercenaries",
-      "importance": "medium",
-      "pubDate": "Fri, 04 Dec 2026 05:00:00 -0500"
     },
     {
       "title": "US plans to send 500 international troops to Gaza – with no winter relief for Palestinians",
@@ -156,54 +204,6 @@
       "link": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro?at_medium=RSS&amp;at_campaign=rss",
       "importance": "medium",
       "pubDate": "Thu, 03 Dec 2026 13:51:18 GMT"
-    },
-    {
-      "title": "Gaza documentary NAZA to stream on the Guardian for free on 7 December",
-      "summary": "<p>Award-winning film about technological systems behind Israel’s killing of Palestinian civilians in Gaza to be released for free to all global audiences</p><ul><li><p><a href=\"https://www.theguardian.com/global/2026/nov/12/naza-how-where-to-watch-gaza-film-documentary\">NAZA: how and where to watch",
-      "source": "The Guardian — Middle East",
-      "link": "https://www.theguardian.com/film/2026/dec/02/gaza-documentary-naza-stream-on-guardian-for-free-7-december",
-      "importance": "medium",
-      "pubDate": "Thu, 03 Dec 2026 11:02:37 GMT"
-    },
-    {
-      "title": "Unrwa fired 70 Gaza staff over fears of Israeli targeting, head of agency says",
-      "summary": "<p>UN relief agency’s acting commissioner general says workers were dismissed because their presence could endanger others</p><p>The head of the UN relief agency for Palestinians sacked 70 employees in Gaza because he believed they were on an Israeli hitlist and their presence could endanger other s",
-      "source": "The Guardian — Middle East",
-      "link": "https://www.theguardian.com/world/2026/dec/02/unrwa-sacked-gaza-staff-israeli-hitlist-safety-fears",
-      "importance": "medium",
-      "pubDate": "Thu, 03 Dec 2026 08:59:58 GMT"
-    },
-    {
-      "title": "Four injured by shrapnel in Riyadh as intercepted Houthi missile hits office tower",
-      "summary": "<p>Attack comes amid uptick in strikes by Yemen’s Houthis inside Saudi Arabia, as fighting between two sides intensifies</p><p>Four people were injured when shrapnel from ⁠an intercepted missile launched by Yemen’s Houthis fell on an office tower in the Saudi capital Riyadh early ⁠on Thursday, offic",
-      "source": "The Guardian — Middle East",
-      "link": "https://www.theguardian.com/world/2026/dec/03/four-injured-shrapnel-riyadh-office-tower-saudi-houthi-missile",
-      "importance": "medium",
-      "pubDate": "Thu, 03 Dec 2026 04:22:31 GMT"
-    },
-    {
-      "title": "Syrian ex-general accused over chemical weapons use held in France",
-      "summary": "<p>Bassam al-Hassan arrested in connection with 2013 attacks after being extradited from Lebanon, prosecutors say</p><p>Syrian former general Bassam al-Hassan has been taken into custody in France over chemical attacks in Syria in 2013 after his extradition from Lebanon, French anti-terror prosecuto",
-      "source": "The Guardian — Middle East",
-      "link": "https://www.theguardian.com/world/2026/dec/02/syria-general-arrested-france-chemical-attacks-2013-bassam-al-hassan",
-      "importance": "medium",
-      "pubDate": "Wed, 02 Dec 2026 22:56:58 GMT"
-    },
-    {
-      "title": "BBC to launch review of its coverage of Israel-Palestine conflict",
-      "summary": "<p>Corporation says ‘independent’ and ‘thorough’ scrutiny will be applied to its reporting on Israel, Gaza, West Bank and southern Lebanon</p><p>The BBC board has announced an “independent, impartial, transparent, thorough and balanced” review of the broadcaster’s handling of the Israel-Palestine co",
-      "source": "The Guardian — Middle East",
-      "link": "https://www.theguardian.com/media/2026/dec/02/bbc-announces-independent-review-israel-palestine-lebanon-conflict",
-      "importance": "medium",
-      "pubDate": "Wed, 02 Dec 2026 18:06:56 GMT"
-    },
-    {
-      "title": "UAE exits Sudan alliance as it hopes UK will lift veto on UN secretary general candidate",
-      "summary": "<p>Abu Dhabi’s withdrawal from Quad is apparent attempt to prove its commitment to a ceasefire and civilian rule in Sudan</p><p>The United Arab Emirates has withdrawn from a diplomatic alliance in an apparent attempt to prove it is committed to a ceasefire and civilian rule in Sudan. The surprise in",
-      "source": "The Guardian — Middle East",
-      "link": "https://www.theguardian.com/world/2026/dec/02/uae-exits-sudan-quad-alliance-uk-veto-lana-nusseibeh-un-secretary-general",
-      "importance": "medium",
-      "pubDate": "Wed, 02 Dec 2026 16:56:00 GMT"
     }
   ]
 }
