@@ -1,65 +1,145 @@
 {
-  "generated": "2026-12-08T00:12:06.497Z",
+  "generated": "2026-12-08T22:09:04.879Z",
   "date": "Tuesday, December 8, 2026",
   "storyCount": 25,
   "feedsChecked": 7,
   "feedsSucceeded": 7,
   "stories": [
     {
-      "title": "More than 100 states pledge to uphold rules of war at Jordan conference",
-      "summary": "Myanmar and Israel are not among the 133 signatories of a declaration on upholding the rules of war.",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/7/more-than-100-states-pledge-to-uphold-rules-of-war-at-jordan-conference?traffic_source=rss",
-      "importance": "medium",
-      "pubDate": "Mon, 07 Dec 2026 23:28:56 +0000"
-    },
-    {
-      "title": "A Palestinian journalist started an online TV show with Gaza's children",
-      "summary": "From a basement in the ruins of Gaza, a group of children tell the world about their lives through an online TV show.",
+      "title": "Syria celebrates two years after Assad's fall",
+      "summary": "Two years after Assad's fall, Syrians mark the anniversary with celebrations and reflection.",
       "source": "NPR World",
-      "link": "https://www.npr.org/2026/12/07/nx-s1-6034586/a-palestinian-journalist-started-an-online-tv-show-with-gazas-children",
+      "link": "https://www.npr.org/2026/12/08/nx-s1-6054883/syria-celebrates-two-years-after-assads-fall",
       "importance": "medium",
-      "pubDate": "Mon, 07 Dec 2026 18:02:51 -0500"
+      "pubDate": "Tue, 08 Dec 2026 16:27:21 -0500"
     },
     {
-      "title": "Trump threatens Ukraine aid, military shift over budget row with Democrats",
-      "summary": "Democrats have suggested they will seek to withhold funding for the Iran war in upcoming budget negotiations.",
+      "title": "Why France is betting billions on nuclear power amid Europe’s energy crisis",
+      "summary": "Macron wants to reduce France's dependence on fossil fuels, but the first new reactor is more than a decade away.",
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats?traffic_source=rss",
+      "link": "https://www.aljazeera.com/news/2026/12/8/why-france-is-betting-billions-on-nuclear-power-amid-europes-energy-crisis?traffic_source=rss",
       "importance": "medium",
-      "pubDate": "Mon, 07 Dec 2026 22:59:50 +0000"
+      "pubDate": "Tue, 08 Dec 2026 21:09:23 +0000"
+    },
+    {
+      "title": "'NAZA' filmmakers expose Israeli military's killing of civilians in Gaza",
+      "summary": "\"NAZA\" is an acronym for the Hebrew term for collateral damage. Israeli filmmakers Yuval Abraham and Rachel Szor say the concept has helped \"normalize\" the killing of civilians in Gaza.",
+      "source": "NPR World",
+      "link": "https://www.npr.org/2026/12/08/nx-s1-6069539/naza-filmmakers",
+      "importance": "medium",
+      "pubDate": "Tue, 08 Dec 2026 15:34:56 -0500"
+    },
+    {
+      "title": "Can Qatar still mediate after Iran’s attack on its LNG carrier?",
+      "summary": "After Iran's attack on Qatar’s LNG carrier, analyst Abdulla Al-Otaibi warns hardliners are gaining.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/can-qatar-still-mediate-after-irans-attack-on-its-lng-carrier?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Tue, 08 Dec 2026 20:32:03 +0000"
+    },
+    {
+      "title": "Hezbollah urges nationwide strike in Lebanon over explosives case",
+      "summary": "The group calls for protests on Wednesday after President Joseph Aoun says there is ‘no going back’ on court decision.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/8/hezbollah-urges-nationwide-strike-in-lebanon-over-explosives-case?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Tue, 08 Dec 2026 20:29:18 +0000"
+    },
+    {
+      "title": "Syrians celebrate two years since ouster of Assad dynasty",
+      "summary": "Syrians face poverty as international promises of investment remain unfulfilled.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/8/syrians-celebrate-two-years-since-ouster-of-assad-dynasty?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Tue, 08 Dec 2026 19:08:48 +0000"
+    },
+    {
+      "title": "The Guardian view on Gadi Eisenkot: ending Netanyahu’s rule is only a start | Editorial",
+      "summary": "<p>A change of leadership in Israel must not become an excuse for Britain to dilute its proposed sanctions against settlements</p><p>Israel <a href=\"https://www.theguardian.com/world/2026/dec/08/gadi-eisenkot-draft-deal-ultra-orthodox-party-israel\">inched closer</a> to a new government on Tuesday, b",
+      "source": "The Guardian — Middle East",
+      "link": "https://www.theguardian.com/commentisfree/2026/dec/08/the-guardian-view-on-gadi-eisenkot-ending-netanyahu-rule-is-only-a-start",
+      "importance": "medium",
+      "pubDate": "Tue, 08 Dec 2026 19:01:40 GMT"
+    },
+    {
+      "title": "Netanyahu pledges to lead protest against Eisenkot ‘government of disaster’",
+      "summary": "Netanyahu urges supporters to protest against Eisenkot's government formation outside the Knesset.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/8/netanyahu-vows-to-lead-protest-against-eisenkot-government-of-disaster?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Tue, 08 Dec 2026 18:41:49 +0000"
+    },
+    {
+      "title": "Eisenkot drafts deal with ultra-orthodox party in bid for ‘Jewish majority’ in Israeli parliament",
+      "summary": "<p>Support of long-term Netanyahu ally United Torah Judaism should allow opposition coalition to take power</p><p>Israel’s ultra-orthodox United Torah Judaism party is expected to break a long-term alliance with Benjamin Netanyahu to back an opposition coalition led by Gadi Eisenkot, clearing a sign",
+      "source": "The Guardian — Middle East",
+      "link": "https://www.theguardian.com/world/2026/dec/08/gadi-eisenkot-draft-deal-ultra-orthodox-party-israel",
+      "importance": "medium",
+      "pubDate": "Tue, 08 Dec 2026 17:51:35 GMT"
+    },
+    {
+      "title": "How much will Lebanon pay for Hezbollah’s gamble?",
+      "summary": "Iran wants leverage, Washington wants Hezbollah taken out, and both can afford to wait longer than Lebanon can.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/opinions/2026/12/8/how-much-will-lebanon-pay-for-hezbollahs-gamble?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Tue, 08 Dec 2026 16:31:53 +0000"
+    },
+    {
+      "title": "France’s Macron announces major nuclear energy expansion",
+      "summary": "The plans to build up to 20 new nuclear reactors are a \"real revolution\" in France's energy system, Macron said.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/8/frances-macron-announces-major-nuclear-energy-expansion?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Tue, 08 Dec 2026 16:08:45 +0000"
+    },
+    {
+      "title": "An Eye for an Eye review – blood money and retribution in real-life chronicle of abuse and murder in Iran",
+      "summary": "<p>Tanaz Eshaghian and Farzad Jafari’s documentary about a domestic killing is an artfully dispassionate portrait of grim patriarchy and women’s rights</p><p>Filmed entirely in Iran, but partly financed by US and Danish production companies, this documentary feels keenly relevant (given its focus on",
+      "source": "The Guardian — Middle East",
+      "link": "https://www.theguardian.com/film/2026/dec/08/an-eye-for-an-eye-review-twisty-turny-tale-personal-retribution-iran",
+      "importance": "medium",
+      "pubDate": "Tue, 08 Dec 2026 13:00:38 GMT"
+    },
+    {
+      "title": "Two years after Assad, optimism gives way to realism in Syria",
+      "summary": "It may be more stable and secure, but many Syrians say life is now harder than it was under the Assads.",
+      "source": "BBC Middle East",
+      "link": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&amp;at_campaign=rss",
+      "importance": "medium",
+      "pubDate": "Tue, 08 Dec 2026 05:53:15 GMT"
+    },
+    {
+      "title": "‘My goal is to get to Saudi Arabia’: the east Africans trapped in Yemen",
+      "summary": "<p>Resumption of fighting has endangered vulnerable refugees and changed migration and smuggling routes</p><p>In mid-August, Daniel* and three relatives left their home in Ethiopia for Somalia, where a smuggler with a boat was waiting for them. The smuggler brought them to the Shabwah governorate an",
+      "source": "The Guardian — Middle East",
+      "link": "https://www.theguardian.com/world/2026/dec/08/my-goal-is-to-get-to-saudi-arabia-the-east-africans-trapped-in-yemen",
+      "importance": "medium",
+      "pubDate": "Tue, 08 Dec 2026 05:00:51 GMT"
+    },
+    {
+      "title": "Israel’s anti-Netanyahu government takes shape – podcast",
+      "summary": "<p>Gadi Eisenkot has finally managed to cobble together a coalition to form a government. What does it mean for Israel – and Palestinians? <strong>Julian Borger</strong> reports.</p><p>For weeks Israel has been in a state of political suspension. The bitterly fought election of October returned no c",
+      "source": "The Guardian — Middle East",
+      "link": "https://www.theguardian.com/news/audio/2026/dec/08/israels-anti-netanyahu-government-takes-shape-podcast",
+      "importance": "medium",
+      "pubDate": "Tue, 08 Dec 2026 03:00:47 GMT"
     },
     {
       "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
-      "summary": "<p>Iran-backed militia also killed nine people in a later series of attacks, shattering Gulf kingdom’s image of security</p><p>Yemen’s Houthis on Sunday struck a landmark skyscraper in Saudi Arabia’s capital and a power plant on the kingdom’s Farasan Island in the Red Sea, officials said, escalating",
+      "summary": "<p>Iran-backed rebel group claims Saudi airstrikes in Yemen kill nine a day after the attack on landmark Riyadh skyscraper</p><p>Yemen’s Houthis on Sunday struck a landmark skyscraper in Saudi Arabia’s capital and a power plant on the kingdom’s Farasan Island in the Red Sea, officials said, escalati",
       "source": "The Guardian — Middle East",
       "link": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
       "importance": "medium",
-      "pubDate": "Mon, 07 Dec 2026 22:06:31 GMT"
+      "pubDate": "Tue, 08 Dec 2026 02:59:17 GMT"
     },
     {
-      "title": "Lebanese army fires tear gas at Hezbollah supporters",
-      "summary": "The Lebanese army fired tear gas at protesters in Martyrs’ Square after they blocked a road.",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/lebanese-army-fires-tear-gas-at-hezbollah-supporters?traffic_source=rss",
+      "title": "Israel is on the verge of a new government. What next?",
+      "summary": "Gadi Eisenkot says he is ready to form the next government, but there are still a number of hurdles to clear.",
+      "source": "BBC Middle East",
+      "link": "https://www.bbc.co.uk/news/articles/cmkgv00kdye3o?at_medium=RSS&amp;at_campaign=rss",
       "importance": "medium",
-      "pubDate": "Mon, 07 Dec 2026 22:06:12 +0000"
-    },
-    {
-      "title": "Israeli cruise ship faces pro-Palestinian protests in Italy",
-      "summary": "An Israeli cruise ship carrying around 1,500 tourists was met with rival chants and protests in Catania, Italy.",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/israeli-cruise-ship-faces-pro-palestinian-protests-in-italy?traffic_source=rss",
-      "importance": "medium",
-      "pubDate": "Mon, 07 Dec 2026 21:14:02 +0000"
-    },
-    {
-      "title": "Hezbollah supporters block roads, burn tyres as protests in Lebanon persist",
-      "summary": "A political and legal battle is playing out on the streets of Beirut as Lebanon seeks to end Hezbollah's influence.",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/7/hezbollah-supporters-block-roads-burn-tyres-as-protests-in-lebanon-persist?traffic_source=rss",
-      "importance": "medium",
-      "pubDate": "Mon, 07 Dec 2026 21:11:38 +0000"
+      "pubDate": "Mon, 07 Dec 2026 19:41:02 GMT"
     },
     {
       "title": "Severe weather in Gaza damages more than 100,000 tents sheltering displaced Palestinians",
@@ -68,14 +148,6 @@
       "link": "https://www.theguardian.com/world/2026/dec/07/gaza-severe-weather-flooding-displaced-palestinians-tents",
       "importance": "medium",
       "pubDate": "Mon, 07 Dec 2026 18:07:21 GMT"
-    },
-    {
-      "title": "Gadi Eisenkot’s incoming Israeli gov’t facing myriad challenges",
-      "summary": "Israeli PM-in-waiting inherits a fragile coalition, deeply divided society and a country embroiled in regional conflict.",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/7/gadi-eisenkots-poisoned-chalice?traffic_source=rss",
-      "importance": "medium",
-      "pubDate": "Mon, 07 Dec 2026 18:02:04 +0000"
     },
     {
       "title": "NAZA directors: why we are making Gaza film available to all – The Latest",
@@ -110,14 +182,6 @@
       "pubDate": "Mon, 07 Dec 2026 16:17:37 GMT"
     },
     {
-      "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
-      "summary": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.",
-      "source": "BBC Middle East",
-      "link": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&amp;at_campaign=rss",
-      "importance": "medium",
-      "pubDate": "Mon, 07 Dec 2026 15:21:07 GMT"
-    },
-    {
       "title": "Israel extends detention of Palestinian Hebrew University student",
       "summary": "<p>Court decision prompts outcry from rights groups who say Mahdi Tounsi’s detention without trial is part of an anti-Arab crackdown</p><p>An Israeli court has approved a six-month administrative detention order against the Palestinian student activist Mahdi Tounsi, allowing him to remain <a href=\"h",
       "source": "The Guardian — Middle East",
@@ -140,70 +204,6 @@
       "link": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&amp;at_campaign=rss",
       "importance": "medium",
       "pubDate": "Mon, 07 Dec 2026 13:10:26 GMT"
-    },
-    {
-      "title": "Gadi Eisenkot set to become Israel's new PM. And, Chuck Schumer won't seek reelection",
-      "summary": "Gadi Eisenkot says he has secured enough support to form a governing coalition and oust Benjamin Netanyahu. And, after securing the Senate Majority Leader position, Schumer says he'll retire in 2028.",
-      "source": "NPR World",
-      "link": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz",
-      "importance": "medium",
-      "pubDate": "Mon, 07 Dec 2026 07:09:08 -0500"
-    },
-    {
-      "title": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
-      "summary": "The former military chief said he had no choice but to form an \"emergency government\" before continuing negotiations to broaden his coalition.",
-      "source": "BBC Middle East",
-      "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&amp;at_campaign=rss",
-      "importance": "medium",
-      "pubDate": "Mon, 07 Dec 2026 09:34:52 GMT"
-    },
-    {
-      "title": "F-16 fighter jet lost after ‘incorrect targeting’ by US aircraft, military says",
-      "summary": "<p>Pentagon official confirms that aircraft crashed near strait of Hormuz after being fired on by US forces</p><p>The US military said that an F-16 fighter jet went down near the strait of Hormuz last week due to “incorrect targeting” by another American aircraft.</p><p>US Central Command (Centcom) ",
-      "source": "The Guardian — Middle East",
-      "link": "https://www.theguardian.com/us-news/2026/dec/06/f-16-downing-incorrect-targeting",
-      "importance": "medium",
-      "pubDate": "Sun, 06 Dec 2026 23:12:36 GMT"
-    },
-    {
-      "title": "Israel’s Eisenkot announces formation of new government to oust Netanyahu – as it happened",
-      "summary": "<p>Dramatic breakthrough follows weeks of negotiations and paves the way for the end of Netanyahu’s tenure as prime minister</p><p>The American Israel Public Affairs Committee (Aipac), the most prominent pro-Israel lobby group in the US, said in a <a href=\"https://x.com/AIPAC/status/2129672619225936",
-      "source": "The Guardian — Middle East",
-      "link": "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates",
-      "importance": "medium",
-      "pubDate": "Sun, 06 Dec 2026 23:04:10 GMT"
-    },
-    {
-      "title": "Watch: What hurdles remain before a new Israeli government forms?",
-      "summary": "Gadi Eisenkot told Israel's President Isaac Herzog he is ready to form a government. The BBC's Jon Donnison explains what hurdles remain.",
-      "source": "BBC Middle East",
-      "link": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&amp;at_campaign=rss",
-      "importance": "medium",
-      "pubDate": "Sun, 06 Dec 2026 22:51:59 GMT"
-    },
-    {
-      "title": "Israel's Gadi Eisenkot announces formation of government",
-      "summary": "Israel's Gadi Eisenkot tells President Herzog he has formed a coalition and is ready to seek Knesset approval, paving the way to become Israel's 15th prime minister.",
-      "source": "NPR World",
-      "link": "https://www.npr.org/2026/12/06/nx-s1-6065501/israels-gadi-eisenkot-announces-formation-of-government",
-      "importance": "medium",
-      "pubDate": "Sun, 06 Dec 2026 17:49:07 -0500"
-    },
-    {
-      "title": "Two years after the fall of Assad regime, some Syrian minorities worry for the future",
-      "summary": "Two years after Assad's fall, Syria's minorities on the Mediterranean coast are mourning loved ones lost to violence and questioning whether there is a place for them in the new Syria.",
-      "source": "NPR World",
-      "link": "https://www.npr.org/2026/12/06/nx-s1-6054885/two-years-after-the-fall-of-assad-regime-some-syrian-minorities-worry-for-the-future",
-      "importance": "medium",
-      "pubDate": "Sun, 06 Dec 2026 17:49:03 -0500"
-    },
-    {
-      "title": "NAZA: how and where to watch the Guardian’s acclaimed Gaza documentary",
-      "summary": "<p>Film features testimony from 24 Israeli officials involved in surveillance and remote killing of Palestinian civilians</p><ul><li><p><a href=\"https://www.theguardian.com/film/ng-interactive/2026/dec/07/naza-the-official-documentary\">For the best viewing experience, watch documentary NAZA here</a>",
-      "source": "The Guardian — Middle East",
-      "link": "https://www.theguardian.com/global/2026/nov/12/naza-how-where-to-watch-gaza-film-documentary",
-      "importance": "medium",
-      "pubDate": "Sun, 06 Dec 2026 22:00:09 GMT"
     }
   ]
 }
