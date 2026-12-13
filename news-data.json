@@ -1,49 +1,121 @@
 {
-  "generated": "2026-12-12T03:52:00.576Z",
-  "date": "Saturday, December 12, 2026",
+  "generated": "2026-12-13T02:28:57.917Z",
+  "date": "Sunday, December 13, 2026",
   "storyCount": 25,
   "feedsChecked": 7,
   "feedsSucceeded": 7,
   "stories": [
     {
-      "title": "Iran war live: Houthi missiles target Riyadh as Yemen fighting escalates",
-      "summary": "Houthi ballistic missiles are downed near Riyadh while fighting rises in Yemen and pressure tightens on besieged Taiz.",
+      "title": "Israelis hold rival rallies for and against Eisenkot’s new government",
+      "summary": "Thousands-strong demonstrations take place at the end of Gadi Eisenkot's second full day as Israel's new prime minister.",
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates?traffic_source=rss",
+      "link": "https://www.aljazeera.com/news/2026/12/13/israelis-hold-rival-rallies-for-and-against-eisenkots-new-government?traffic_source=rss",
       "importance": "medium",
-      "pubDate": "Sat, 12 Dec 2026 00:00:00 +0000"
+      "pubDate": "Sun, 13 Dec 2026 00:28:53 +0000"
+    },
+    {
+      "title": "Iran war live: Tehran says air defences rebuilt; Israel kills 9 in Gaza",
+      "summary": "Iranian commander says Iran has rebuilt its air defences as US says its blockade has cut off oil exports to China.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Sun, 13 Dec 2026 00:00:00 +0000"
+    },
+    {
+      "title": "Ben-Gvir sprayed by water cannon during anti-Eisenkot protest",
+      "summary": "Israel’s ex-National Security Minister Itamar Ben-Gvir was sprayed by a water cannon at anti-Eisenkot protests.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/ben-gvir-sprayed-by-water-cannon-during-anti-eisenkot-protest?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Sat, 12 Dec 2026 23:54:21 +0000"
+    },
+    {
+      "title": "Ben-Gvir sprayed with sewage water during anti-Eisenkot protest",
+      "summary": "Israel’s ex-National Security Minister Ben-Gvir was sprayed by a water cannon at protests against Eisenkot’s government.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/ben-gvir-sprayed-with-sewage-water-during-anti-eisenkot-protest?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Sat, 12 Dec 2026 23:06:57 +0000"
+    },
+    {
+      "title": "As attacks ramp up on Kyiv, Russia says diplomats remain at their own peril",
+      "summary": "Russia's escalating missile and jet-powered drone strikes on central Kyiv have made life dangerously unpredictable for residents of the Ukrainian capital, including diplomats whose embassies were damaged by attacks.",
+      "source": "NPR World",
+      "link": "https://www.npr.org/2026/12/12/nx-s1-6070527/as-attacks-ramp-up-on-kyiv-russia-says-diplomats-remain-at-their-own-peril",
+      "importance": "medium",
+      "pubDate": "Sat, 12 Dec 2026 17:35:46 -0500"
+    },
+    {
+      "title": "Syrian activist returns to Sednaya prison where he was detained",
+      "summary": "Omar Alshogre revisited Syria’s notorious Sednaya prison for the first time since he left in 2015.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-sv-omar-alshogre-returns-saydnaya-prison-syria?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Sat, 12 Dec 2026 19:33:11 +0000"
+    },
+    {
+      "title": "Who should be responsible for ISIL-linked detainees?",
+      "summary": "US wants countries to repatriate their citizens from Syria and Iraq.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/inside-story/2026/12/12/who-should-be-responsible-for-isil-linked-detainees?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Sat, 12 Dec 2026 19:31:28 +0000"
+    },
+    {
+      "title": "Who is Ron Prosor, Eisenkot’s pick for Israeli Ambassador to the US?",
+      "summary": "Prosor, 68, has held diplomatic posts in the UK, US, at the UN and most recently as Israeli ambassador to Germany.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/12/who-is-ron-prosor-eisenkots-pick-for-israeli-ambassador-to-the-us?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Sat, 12 Dec 2026 19:16:45 +0000"
+    },
+    {
+      "title": "Baby delivered by C-section in Gaza after mother killed in Israeli strike – video",
+      "summary": "<p>Doctors performed an emergency caesarean section to deliver a baby after his mother, Rawya Abu Musa, 37, and father were killed in an Israeli airstrike in Khan Younis, Gaza, on Saturday. The baby was saved but was critically injured, wounded by a piece of shrapnel in his back that had pierced his",
+      "source": "The Guardian — Middle East",
+      "link": "https://www.theguardian.com/world/video/2026/dec/12/baby-delivered-by-c-section-in-gaza-after-mother-killed-in-israeli-strike-video",
+      "importance": "medium",
+      "pubDate": "Sat, 12 Dec 2026 18:54:51 GMT"
+    },
+    {
+      "title": "Gaza baby saved by C-section after Israeli airstrike kills mother",
+      "summary": "<p>Doctors perform emergency surgery after detecting vital signs from baby, whose father was also killed in the attack</p><p>Doctors in Gaza managed to save a baby from his mother’s womb, delivering him successfully shortly after his mother and father were killed by an Israeli airstrike on their hom",
+      "source": "The Guardian — Middle East",
+      "link": "https://www.theguardian.com/world/2026/dec/12/gaza-baby-saved-by-c-section-after-israeli-airstrike-kills-mother",
+      "importance": "medium",
+      "pubDate": "Sat, 12 Dec 2026 16:35:24 GMT"
+    },
+    {
+      "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+      "summary": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
+      "source": "BBC Middle East",
+      "link": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&amp;at_campaign=rss",
+      "importance": "medium",
+      "pubDate": "Sat, 12 Dec 2026 12:44:39 GMT"
     },
     {
       "title": "Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM",
-      "summary": "<p>Former national basketball team player and married couple among those killed in series of strikes across strip</p><p>Israeli strikes have killed 10 Palestinians in Gaza, including a former national basketball team player and a married couple, according to local and medical sources.</p><p>The stri",
+      "summary": "<p>Former national basketball team player and married couple among those killed in series of strikes </p><p>Israeli strikes have killed 10 Palestinians in Gaza, including a former national basketball team player and a married couple, according to local and medical sources.</p><p>The strikes came on ",
       "source": "The Guardian — Middle East",
       "link": "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm",
       "importance": "medium",
-      "pubDate": "Fri, 11 Dec 2026 21:41:24 GMT"
+      "pubDate": "Sat, 12 Dec 2026 11:50:21 GMT"
     },
     {
-      "title": "Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire",
-      "summary": "US President Trump says temporary ceasefires to be held over the New Year and Orthodox Christmas holidays.",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire?traffic_source=rss",
+      "title": "Netanyahu’s ousting closes a chapter – but until Gaza is addressed, the page of history is yet to turn | Steve Bloomfield",
+      "summary": "<p>Despite a ‘ceasefire’ and ‘peace plan’, the nightmare in Gaza goes on. If Gadi Eisenkot’s new government fails to act, it is no better than the last</p><p>A few hours before the Knesset met <a href=\"https://www.theguardian.com/world/2026/dec/09/knesset-vote-new-israel-government-gadi-eisenkot-net",
+      "source": "The Guardian — Middle East",
+      "link": "https://www.theguardian.com/commentisfree/2026/dec/12/benjamin-netanyahu-gaza-ceasefire-peace-plan",
       "importance": "medium",
-      "pubDate": "Fri, 11 Dec 2026 21:26:44 +0000"
+      "pubDate": "Sat, 12 Dec 2026 09:00:30 GMT"
     },
     {
-      "title": "Mamdani welcomes Netanyahu’s exit, calls for end to Gaza genocide",
-      "summary": "New York Mayor Zohran Mamdani welcomed Benjamin Netanyahu’s departure as Israeli prime minister.",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/11-12-clip-mamdani-netanyahu-israel-gaza?traffic_source=rss",
+      "title": "Netanyahu’s fall may bring short-term relief to the Palestinians but the occupation has no end in sight",
+      "summary": "<p>Eisenkot promises meaningful change as prime minister but is unlikely to roll back the wave of illegal settlements</p><p>The ousting of Benjamin Netanyahu’s far-right government is likely to bring some immediate relief for Palestinians enduring the most intense Israeli violence, whether from <a h",
+      "source": "The Guardian — Middle East",
+      "link": "https://www.theguardian.com/world/2026/dec/12/netanyahu-fall-eisenkot-bring-relief-palestine-but-occupation-no-end-in-sight",
       "importance": "medium",
-      "pubDate": "Fri, 11 Dec 2026 21:11:36 +0000"
-    },
-    {
-      "title": "Can Gadi Eisenkot deliver political change in Israel?",
-      "summary": "New Israeli prime minister is leading a politically disparate coalition government.",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/inside-story/2026/12/11/can-gadi-eisenkot-deliver-political-change-in-israel?traffic_source=rss",
-      "importance": "medium",
-      "pubDate": "Fri, 11 Dec 2026 20:31:19 +0000"
+      "pubDate": "Sat, 12 Dec 2026 06:00:30 GMT"
     },
     {
       "title": "What could change under new Israeli PM Eisenkot - and what won’t? - The Latest",
@@ -132,78 +204,6 @@
       "link": "https://www.theguardian.com/global-development/2026/dec/11/yemen-airstrike-turbah-children-killed-ice-cream-sellers",
       "importance": "medium",
       "pubDate": "Fri, 11 Dec 2026 05:00:48 GMT"
-    },
-    {
-      "title": "World leaders welcome Eisenkot’s election – as it happened",
-      "summary": "<p>This blog is now closed. See our full reports:</p><ul><li><p><a href=\"https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu\">Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu</a></p></li><li><p><a href=\"https://www.theguardian.",
-      "source": "The Guardian — Middle East",
-      "link": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
-      "importance": "medium",
-      "pubDate": "Fri, 11 Dec 2026 02:40:37 GMT"
-    },
-    {
-      "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
-      "summary": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power.",
-      "source": "BBC Middle East",
-      "link": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&amp;at_campaign=rss",
-      "importance": "medium",
-      "pubDate": "Fri, 11 Dec 2026 00:12:22 GMT"
-    },
-    {
-      "title": "Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu",
-      "summary": "<p>New leader tells Knesset he will heal ‘national rupture and division’ after years of far-right government</p><p>Gadi Eisenkot has been sworn in as Israel’s prime minister, promising to heal “national rupture and division” and restore his country’s international standing, after four years of far-r",
-      "source": "The Guardian — Middle East",
-      "link": "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu",
-      "importance": "medium",
-      "pubDate": "Thu, 10 Dec 2026 22:55:10 GMT"
-    },
-    {
-      "title": "Watch: Eisenkot is Israel's new PM, so what now for Netanyahu?",
-      "summary": "Israel's former military chief Gadi Eisenkot has replaced Benjamin Netanyahu as prime minister and vowed to \"change the course\" of the country.",
-      "source": "BBC Middle East",
-      "link": "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo?at_medium=RSS&amp;at_campaign=rss",
-      "importance": "medium",
-      "pubDate": "Thu, 10 Dec 2026 22:12:55 GMT"
-    },
-    {
-      "title": "After three decades and two comebacks, is this the end of Netanyahu’s political career?",
-      "summary": "<p>The former Israeli PM faces a corruption trial and is wanted by the ICC, but he will be poised to return if the new government fails</p><p>Benjamin Netanyahu has been ousted as Israel’s prime minister, but no one acquainted with his long career is writing his political obituary just yet – let alo",
-      "source": "The Guardian — Middle East",
-      "link": "https://www.theguardian.com/world/2026/dec/06/benjamin-netanyahu-israel-politics",
-      "importance": "medium",
-      "pubDate": "Thu, 10 Dec 2026 20:24:24 GMT"
-    },
-    {
-      "title": "US ends temporary protected status for eligible Lebanese people",
-      "summary": "<p>Announcement comes as US state department warns American citizens: ‘Do not travel to Lebanon for any reason’</p><p>The US is terminating temporary protected status (TPS) for Lebanon, ending protections for eligible Lebanese nationals living in the United States.</p><p>On Thursday, Markwayne Mulli",
-      "source": "The Guardian — Middle East",
-      "link": "https://www.theguardian.com/us-news/2026/dec/10/tps-lebanon-ended",
-      "importance": "medium",
-      "pubDate": "Thu, 10 Dec 2026 19:50:03 GMT"
-    },
-    {
-      "title": "Iran’s shadow soldiers: the secret network behind Europe terror plots - The Latest",
-      "summary": "<p>Revelations from arrests and court proceedings have raised concerns about the role of clandestine Iranian networks in a wave of terror plots across Europe. Planned attacks in the Netherlands, Sweden and UK suggest Tehran’s campaign of sabotage and violence may extend further than once thought. Mi",
-      "source": "The Guardian — Middle East",
-      "link": "https://www.theguardian.com/news/video/2026/dec/10/irans-shadow-soldiers-the-secret-network-behind-europe-terror-plots-the-latest",
-      "importance": "medium",
-      "pubDate": "Thu, 10 Dec 2026 19:00:52 GMT"
-    },
-    {
-      "title": "Iran’s shadow soldiers: gig economy terrorism? – The Latest",
-      "summary": "<p>Revelations from arrests and court proceedings have raised concerns about the role of clandestine Iranian networks in a wave of terror plots across Europe. Planned attacks in the Netherlands, Sweden and UK suggest Tehran’s campaign of sabotage and violence may extend further than once thought. Mi",
-      "source": "The Guardian — Middle East",
-      "link": "https://www.theguardian.com/news/audio/2026/dec/10/iran-shadow-soldiers-gig-economy-terrorism-the-latest",
-      "importance": "medium",
-      "pubDate": "Thu, 10 Dec 2026 18:39:24 GMT"
-    },
-    {
-      "title": "Why Britain must get behind Lana Nusseibeh at UN | Letter",
-      "summary": "<p><strong>Michael Stopford </strong>says it would be a stellar opportunity for the United Nations to be led by a woman from the Middle East</p><p>As a former UN staffer, having worked almost 20 years with the UN secretariat in New York, Geneva and Washington DC for four secretary generals, I find y",
-      "source": "The Guardian — Middle East",
-      "link": "https://www.theguardian.com/world/2026/dec/10/why-britain-must-get-behind-lana-nusseibeh-at-un",
-      "importance": "medium",
-      "pubDate": "Thu, 10 Dec 2026 17:17:46 GMT"
     }
   ]
 }
