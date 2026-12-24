@@ -1,10 +1,106 @@
 {
-  "generated": "2026-12-23T17:40:15.537Z",
-  "date": "Wednesday, December 23, 2026",
+  "generated": "2026-12-24T17:29:14.895Z",
+  "date": "Thursday, December 24, 2026",
   "storyCount": 25,
   "feedsChecked": 7,
   "feedsSucceeded": 7,
   "stories": [
+    {
+      "title": "Two Indian crew missing after tankers struck off Oman coast",
+      "summary": "Iran's military officials say at least three tankers struck naval mines in the Strait of Hormuz on Thursday.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Thu, 24 Dec 2026 16:04:11 +0000"
+    },
+    {
+      "title": "Three killed, seven injured in car explosion in Syria’s Damascus",
+      "summary": "Syria's Internal Security Forces say blast took place 'in a taxi' in the Mezzeh district.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Thu, 24 Dec 2026 15:00:34 +0000"
+    },
+    {
+      "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+      "summary": "Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire. It is the first of three 48-hour holiday pauses planned, with others set for New Year's and Orthodox Christmas.",
+      "source": "NPR World",
+      "link": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+      "importance": "medium",
+      "pubDate": "Thu, 24 Dec 2026 09:40:34 -0500"
+    },
+    {
+      "title": "From ‘shareholder’ to mere neighbour? Why Iran is lashing out at Iraq",
+      "summary": "Experts say al-Zaidi’s push to curb Iran’s influence and deepen US ties risks turning Iraq into a direct battleground.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/features/2026/12/24/from-shareholder-to-mere-neighbour-why-iran-is-lashing-out-at-iraq?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Thu, 24 Dec 2026 13:54:46 +0000"
+    },
+    {
+      "title": "‘New wine in old bottles’: EU, Israel agree to reset ties under Eisenkot",
+      "summary": "Relations between the European Union and Israel had deteriorated sharply under Netanyahu.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/24/eu-israel-reset-roadmap-what-to-know?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Thu, 24 Dec 2026 13:00:19 +0000"
+    },
+    {
+      "title": "‘We had to put three babies in one incubator’: life, death and hope on a Gaza neonatal ward",
+      "summary": "<p>Al-Sahaba is one of few operational neonatal intensive care units in Gaza, and doctors face impossible decisions to help babies survive</p><p>In the white-panelled room lie seven small arcs, beeping. Each one holds a newborn, some of them tiny with prematurity, others yellow with extreme levels o",
+      "source": "The Guardian — Middle East",
+      "link": "https://www.theguardian.com/global-development/2026/dec/24/life-death-hope-on-gaza-neonatal-ward",
+      "importance": "medium",
+      "pubDate": "Thu, 24 Dec 2026 12:00:24 GMT"
+    },
+    {
+      "title": "Turkiye begins transfer of Russian S-400 missile systems",
+      "summary": "Ankara says the process of lifting US sanctions can take place once the transfer is completed.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/24/turkiye-begins-transfer-of-russian-s-400-missile-systems?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Thu, 24 Dec 2026 11:43:44 +0000"
+    },
+    {
+      "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
+      "summary": "Thousands of flights have been delayed after a powerful winter storm arrived on the East Coast. And, the temporary ceasefire between Ukraine and Russia comes a day after Russia launched deadly attacks.",
+      "source": "NPR World",
+      "link": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
+      "importance": "medium",
+      "pubDate": "Thu, 24 Dec 2026 06:30:18 -0500"
+    },
+    {
+      "title": "Israeli strikes kill three in Gaza as children’s hospital generator fails",
+      "summary": "A Palestinian man and his wife were killed and their children injured in an Israeli strike, medical sources say.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Thu, 24 Dec 2026 10:46:42 +0000"
+    },
+    {
+      "title": "Israeli military data shows it has held back vital aid to Gaza in breach of Trump plan",
+      "summary": "<p>Humanitarian supplies reaching territory are far below agreed minimum thresholds</p><p>Israel has been choking off aid to Gaza for months, its own military data shows, keeping shipments far below minimum thresholds agreed under Donald Trump’s plan for the territory.</p><p>That 20-point agreement ",
+      "source": "The Guardian — Middle East",
+      "link": "https://www.theguardian.com/world/ng-interactive/2026/dec/24/shelter-water-health-food-security-disaster-data-israel-aid-gaza",
+      "importance": "medium",
+      "pubDate": "Thu, 24 Dec 2026 10:28:57 GMT"
+    },
+    {
+      "title": "U.S. and China agree to extend their trade truce for 6 months",
+      "summary": "The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China's rare earth elements that are essential to the manufacturing of products ranging from electric vehicles to fighter jets and missiles.",
+      "source": "NPR World",
+      "link": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+      "importance": "medium",
+      "pubDate": "Thu, 24 Dec 2026 01:33:05 -0500"
+    },
+    {
+      "title": "Ex-Syrian military police chief sentenced to death over Saydnaya prison torture",
+      "summary": "Akram al-Abdullah controlled the notorious prison, which Amnesty International called the \"human slaughterhouse\", for three years.",
+      "source": "BBC Middle East",
+      "link": "https://www.bbc.co.uk/news/articles/cqz00m7vnzl1o?at_medium=RSS&amp;at_campaign=rss",
+      "importance": "medium",
+      "pubDate": "Wed, 23 Dec 2026 18:54:05 GMT"
+    },
     {
       "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
       "summary": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
@@ -12,30 +108,6 @@
       "link": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&amp;at_campaign=rss",
       "importance": "medium",
       "pubDate": "Wed, 23 Dec 2026 16:56:28 GMT"
-    },
-    {
-      "title": "People in Lebanon adapt to protests and road closures",
-      "summary": "People in Lebanon are affected by road closures as pro-Hezbollah protests enter their fourth week.",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/people-in-lebanon-adapt-to-protests-and-road-closures?traffic_source=rss",
-      "importance": "medium",
-      "pubDate": "Wed, 23 Dec 2026 16:38:11 +0000"
-    },
-    {
-      "title": "Settler raids and demolitions mount as Israel pushes ‘Greater Jerusalem’",
-      "summary": "Masked settler attacks, home demolitions and 'Greater Jerusalem' settlement plans squeeze West Bank Palestinians.",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/23/settler-raids-and-demolitions-mount-as-israel-pushes-greater-jerusalem?traffic_source=rss",
-      "importance": "medium",
-      "pubDate": "Wed, 23 Dec 2026 16:34:23 +0000"
-    },
-    {
-      "title": "Spain withdraws from Eurovision over Gaza for second consecutive year",
-      "summary": "The country is the third to boycott next year's competition after Ireland and the Netherlands.",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/23/spain-withdraws-from-eurovision-over-gaza-for-second-consecutive-year?traffic_source=rss",
-      "importance": "medium",
-      "pubDate": "Wed, 23 Dec 2026 16:12:58 +0000"
     },
     {
       "title": "World Central Kitchen chef José Andrés presses Israel to ease import restrictions in Gaza",
@@ -46,14 +118,6 @@
       "pubDate": "Wed, 23 Dec 2026 16:12:28 GMT"
     },
     {
-      "title": "Iran’s strategy for a wider war and building economic resilience",
-      "summary": "Tehran is expanding the scope of military deterrence while restructuring the economy to withstand the US sanctions.",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/opinions/2026/12/23/irans-strategy-for-a-wider-war-and-building-economic-resilience?traffic_source=rss",
-      "importance": "medium",
-      "pubDate": "Wed, 23 Dec 2026 15:43:05 +0000"
-    },
-    {
       "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
       "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
       "source": "BBC Middle East",
@@ -62,28 +126,12 @@
       "pubDate": "Wed, 23 Dec 2026 15:26:37 GMT"
     },
     {
-      "title": "Ukrainians shelter in Kyiv’s metro station before Christmas ceasefire",
-      "summary": "Footage shows Ukrainians taking shelter in a Kyiv metro station during an air raid alert on Wednesday",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/ukrainians-shelter-in-kyivs-metro-station-before-christmas-ceasefire?traffic_source=rss",
-      "importance": "medium",
-      "pubDate": "Wed, 23 Dec 2026 15:03:08 +0000"
-    },
-    {
       "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
-      "summary": "<p>Brent crude slips 3.6% on Wednesday morning to $90.51 a barrel, bringing five-day run of rising prices to end</p><p>The price of oil has fallen after Donald Trump said there were no “immediate” plans for US military action against Iran, and there are forecasts of a further slide in 2027.</p><p>Th",
+      "summary": "<p>Brent crude slips about 3% to $91.01 a barrel, bringing five-day run of rising prices to end</p><p>The price of oil has fallen after Donald Trump said there were no “immediate” plans for US military action against Iran, and there are forecasts of a further slide in 2027.</p><p>The price of Brent ",
       "source": "The Guardian — Middle East",
       "link": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
       "importance": "medium",
       "pubDate": "Wed, 23 Dec 2026 14:22:17 GMT"
-    },
-    {
-      "title": "Jerusalem Daily: Eisenkot gifts Trump olive tree made from Gaza",
-      "summary": "Jerusalem Daily: Eisenkot gifts Trump olive tree made from Gaza",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/jerusalem-daily-eisenkot-gifts-trump-olive-tree-made-from-gaza?traffic_source=rss",
-      "importance": "medium",
-      "pubDate": "Wed, 23 Dec 2026 14:16:50 +0000"
     },
     {
       "title": "Iran's detention of British couple arbitrary, UK Foreign Office says",
@@ -94,60 +142,12 @@
       "pubDate": "Wed, 23 Dec 2026 13:54:28 GMT"
     },
     {
-      "title": "‘Board of Peace’ accused of adopting Israeli position by Hamas",
-      "summary": "Analysts say the selective implementation of Trump’s peace plan is entrenching Israel’s occupation.",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/23/board-of-peace-accused-of-adopting-israeli-position-by-hamas?traffic_source=rss",
-      "importance": "medium",
-      "pubDate": "Wed, 23 Dec 2026 13:53:39 +0000"
-    },
-    {
-      "title": "French students from Jewish schools ‘volunteered at Israeli bases’",
-      "summary": "France has launched an inquiry after reports say Jewish students helped Israeli soldiers on active duty.",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/23/french-students-from-jewish-schools-volunteered-at-israeli-bases?traffic_source=rss",
-      "importance": "medium",
-      "pubDate": "Wed, 23 Dec 2026 13:47:47 +0000"
-    },
-    {
       "title": "What did Gadi Eisenkot and Donald Trump discuss in first meeting?",
       "summary": "US President Donald Trump has said there are no immediate plans for further military action in Iran after talks with Israel's new Prime Minister Gadi Eisenkot.",
       "source": "BBC Middle East",
       "link": "https://www.bbc.co.uk/news/videos/crjee3qwk3kyo?at_medium=RSS&amp;at_campaign=rss",
       "importance": "medium",
       "pubDate": "Wed, 23 Dec 2026 13:44:37 GMT"
-    },
-    {
-      "title": "Hezbollah supporters cripple traffic in Beirut with roadblock protests",
-      "summary": "Beirut is gripped by mounting unrest, with roadblocks, burning tires and escalating political tensions",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/hezbollah-supporters-cripple-traffic-in-beirut-with-roadblock-protests?traffic_source=rss",
-      "importance": "medium",
-      "pubDate": "Wed, 23 Dec 2026 13:27:48 +0000"
-    },
-    {
-      "title": "Nepal receives bodies of UN peacekeepers killed by Israel in Syria",
-      "summary": "Prime Minister Shah honours the fallen soldiers at Kathmandu airport, draping national flags over their coffins.",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/23/nepal-receives-bodies-of-un-peacekeepers-killed-by-israel-in-syria?traffic_source=rss",
-      "importance": "medium",
-      "pubDate": "Wed, 23 Dec 2026 12:58:12 +0000"
-    },
-    {
-      "title": "After Eisenkot talks, Trump puts Israeli withdrawal from Syria on the table",
-      "summary": "Analysts say new Israeli prime minister set for predecessor's policy continuity, with likely exception of Syria.",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/23/after-eisenkot-talks-trump-puts-israeli-withdrawal-from-syria-on-the-table?traffic_source=rss",
-      "importance": "medium",
-      "pubDate": "Wed, 23 Dec 2026 12:55:20 +0000"
-    },
-    {
-      "title": "Israeli forces intensify occupied West Bank raids, arrest dozens",
-      "summary": "Palestinian Prisoners Club says the arrest campaign targeted released prisoners and other citizens.",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/23/israeli-forces-intensify-occupied-west-bank-raids-arrest-dozens?traffic_source=rss",
-      "importance": "medium",
-      "pubDate": "Wed, 23 Dec 2026 12:42:18 +0000"
     },
     {
       "title": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
@@ -182,14 +182,6 @@
       "pubDate": "Wed, 23 Dec 2026 09:00:27 GMT"
     },
     {
-      "title": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
-      "summary": "Trump offered the comments after meeting with Israeli Prime Minister Gadi Eisenkot. The president asserted that Iran is on its heels militarily and economically and that new action was not needed.",
-      "source": "NPR World",
-      "link": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
-      "importance": "medium",
-      "pubDate": "Wed, 23 Dec 2026 01:11:14 -0500"
-    },
-    {
       "title": "Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot",
       "summary": "<p>US president welcomes new Israeli prime minister to Mar-a-Lago, with private discussions also addressing US aid</p><ul><li><p><a href=\"https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates\">US politics: live ",
       "source": "The Guardian — Middle East",
@@ -204,6 +196,14 @@
       "link": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
       "importance": "medium",
       "pubDate": "Tue, 22 Dec 2026 18:01:51 GMT"
+    },
+    {
+      "title": "Houthis and Yemen government trade blame after strike kills 17",
+      "summary": "The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area.",
+      "source": "BBC Middle East",
+      "link": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&amp;at_campaign=rss",
+      "importance": "medium",
+      "pubDate": "Tue, 22 Dec 2026 17:11:51 GMT"
     }
   ]
 }
