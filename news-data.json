@@ -1,25 +1,113 @@
 {
-  "generated": "2026-12-24T17:29:14.895Z",
-  "date": "Thursday, December 24, 2026",
+  "generated": "2026-12-25T17:26:46.261Z",
+  "date": "Friday, December 25, 2026",
   "storyCount": 25,
   "feedsChecked": 7,
   "feedsSucceeded": 7,
   "stories": [
     {
-      "title": "Two Indian crew missing after tankers struck off Oman coast",
-      "summary": "Iran's military officials say at least three tankers struck naval mines in the Strait of Hormuz on Thursday.",
+      "title": "Finland says it likely shot down an armed Russian cruise missile",
+      "summary": "Finland summons Russia’s ambassador as its president says there is no evidence the country was deliberately targeted.",
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
+      "link": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
       "importance": "medium",
-      "pubDate": "Thu, 24 Dec 2026 16:04:11 +0000"
+      "pubDate": "Fri, 25 Dec 2026 15:10:00 +0000"
     },
     {
-      "title": "Three killed, seven injured in car explosion in Syria’s Damascus",
-      "summary": "Syria's Internal Security Forces say blast took place 'in a taxi' in the Mezzeh district.",
+      "title": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
+      "summary": "The pope also decries the threat of AI and people's 'thirst for profit and success' instead of building together.",
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss",
+      "link": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss",
       "importance": "medium",
-      "pubDate": "Thu, 24 Dec 2026 15:00:34 +0000"
+      "pubDate": "Fri, 25 Dec 2026 14:29:32 +0000"
+    },
+    {
+      "title": "Russia says ceasefire holding as both sides report thousands of violations",
+      "summary": "Ukraine reports 4,000 kamikaze drones in 24 hours as Russia accuses Kyiv of over 3,000 Christmas truce violations.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Fri, 25 Dec 2026 13:23:27 +0000"
+    },
+    {
+      "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+      "summary": "Pope Leo XIV called for an awakening of the world's conscience in his traditional Christmas Day message, lamenting \"the darkness and cold\" suffered by children in Ukraine, Gaza and Sudan.",
+      "source": "NPR World",
+      "link": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
+      "importance": "medium",
+      "pubDate": "Fri, 25 Dec 2026 07:21:37 -0500"
+    },
+    {
+      "title": "Gaza’s widows: Between motherhood, trauma and endless responsibilities",
+      "summary": "Palestinian women who survived deadly Israeli attacks struggle to provide for children while also coping with trauma.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/features/2026/12/25/gazas-widows-between-motherhood-trauma-and-endless-responsibilities?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Fri, 25 Dec 2026 12:05:58 +0000"
+    },
+    {
+      "title": "‘We pray to stop war’: Gaza’s Christians mark Christmas amid uncertainty",
+      "summary": "Gaza's small Christian community prays for normal life as dozens gather at Holy Family Church amid Israeli attacks.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/25/we-pray-to-stop-war-gazas-christians-mark-christmas-amid-uncertainty?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Fri, 25 Dec 2026 11:32:57 +0000"
+    },
+    {
+      "title": "What’s behind Russian workers’ deaths at Bangladesh’s nuclear power plant?",
+      "summary": "Police say 51 Russians, including three this month, associated with $13bn Rooppur nuclear project have died since 2017.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/25/whats-behind-russian-workers-deaths-at-bangladeshs-nuclear-power-plant?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Fri, 25 Dec 2026 11:17:31 +0000"
+    },
+    {
+      "title": "Anger after Israeli officers take selfie with unconscious Palestinian woman",
+      "summary": "A viral photo of Israeli border police officers with a slumped Palestinian woman renews scrutiny of abusive posts.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/25/whats-behind-a-viral-photo-israeli-officers-took-with-elderly-palestinian?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Fri, 25 Dec 2026 10:37:24 +0000"
+    },
+    {
+      "title": "Israel finds its military most likely killed captive soldier in Gaza",
+      "summary": "Sergeant Tamir Nimrodi was killed on October 9, 2023, during indiscriminate bombing of Gaza by Israeli forces.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Fri, 25 Dec 2026 09:54:06 +0000"
+    },
+    {
+      "title": "The language of Jesus, on the lips of Syria’s children",
+      "summary": "In Syria's mountains, Christians and Muslims are striving to keep their shared language alive.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/features/longform/2026/12/25/the-language-of-jesus-on-the-lips-of-syrias-children?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Fri, 25 Dec 2026 09:28:42 +0000"
+    },
+    {
+      "title": "Syrians celebrate Christmas amid instability",
+      "summary": "Christian Syrians celebrate Christmas in Damascus, hoping for peace and stability",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/syrians-celebrate-christmas-amid-instability?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Fri, 25 Dec 2026 09:00:52 +0000"
+    },
+    {
+      "title": "Alarm at US building new Jerusalem embassy on Palestinian land",
+      "summary": "<p>Landowners’ families fear no change under Gadi Eisenkot after approval of 3,000 homes in occupied West Bank</p><p>Israel has been engaged in the steady appropriation of land owned by Palestinians for decades as part of a pattern of annexation that goes back to 1948.</p><p>There may be no greater ",
+      "source": "The Guardian — Middle East",
+      "link": "https://www.theguardian.com/us-news/2026/dec/25/alarm-at-us-building-new-jerusalem-embassy-on-palestinian-land",
+      "importance": "medium",
+      "pubDate": "Fri, 25 Dec 2026 06:00:44 GMT"
+    },
+    {
+      "title": "So 2026 proved to be a year of reckoning after all – and contained more than a few seeds of hope | Jonathan Freedland",
+      "summary": "<p>Three unwise men – Netanyahu, Orbán and Trump – got their electoral deserts, while populists lost out in Brazil and Serbia. Amid the festive lights, let’s take the wins</p><p>When it comes to following annual traditions, some years are easier than others. I am only partly referring to the festivi",
+      "source": "The Guardian — Middle East",
+      "link": "https://www.theguardian.com/commentisfree/2026/dec/25/2026-reckoning-hope-netanyahu-trump-viktor-orban-brazil-serbia",
+      "importance": "medium",
+      "pubDate": "Fri, 25 Dec 2026 05:00:45 GMT"
     },
     {
       "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
@@ -30,36 +118,12 @@
       "pubDate": "Thu, 24 Dec 2026 09:40:34 -0500"
     },
     {
-      "title": "From ‘shareholder’ to mere neighbour? Why Iran is lashing out at Iraq",
-      "summary": "Experts say al-Zaidi’s push to curb Iran’s influence and deepen US ties risks turning Iraq into a direct battleground.",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/features/2026/12/24/from-shareholder-to-mere-neighbour-why-iran-is-lashing-out-at-iraq?traffic_source=rss",
-      "importance": "medium",
-      "pubDate": "Thu, 24 Dec 2026 13:54:46 +0000"
-    },
-    {
-      "title": "‘New wine in old bottles’: EU, Israel agree to reset ties under Eisenkot",
-      "summary": "Relations between the European Union and Israel had deteriorated sharply under Netanyahu.",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/24/eu-israel-reset-roadmap-what-to-know?traffic_source=rss",
-      "importance": "medium",
-      "pubDate": "Thu, 24 Dec 2026 13:00:19 +0000"
-    },
-    {
       "title": "‘We had to put three babies in one incubator’: life, death and hope on a Gaza neonatal ward",
       "summary": "<p>Al-Sahaba is one of few operational neonatal intensive care units in Gaza, and doctors face impossible decisions to help babies survive</p><p>In the white-panelled room lie seven small arcs, beeping. Each one holds a newborn, some of them tiny with prematurity, others yellow with extreme levels o",
       "source": "The Guardian — Middle East",
       "link": "https://www.theguardian.com/global-development/2026/dec/24/life-death-hope-on-gaza-neonatal-ward",
       "importance": "medium",
       "pubDate": "Thu, 24 Dec 2026 12:00:24 GMT"
-    },
-    {
-      "title": "Turkiye begins transfer of Russian S-400 missile systems",
-      "summary": "Ankara says the process of lifting US sanctions can take place once the transfer is completed.",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/24/turkiye-begins-transfer-of-russian-s-400-missile-systems?traffic_source=rss",
-      "importance": "medium",
-      "pubDate": "Thu, 24 Dec 2026 11:43:44 +0000"
     },
     {
       "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
@@ -70,28 +134,12 @@
       "pubDate": "Thu, 24 Dec 2026 06:30:18 -0500"
     },
     {
-      "title": "Israeli strikes kill three in Gaza as children’s hospital generator fails",
-      "summary": "A Palestinian man and his wife were killed and their children injured in an Israeli strike, medical sources say.",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails?traffic_source=rss",
-      "importance": "medium",
-      "pubDate": "Thu, 24 Dec 2026 10:46:42 +0000"
-    },
-    {
       "title": "Israeli military data shows it has held back vital aid to Gaza in breach of Trump plan",
       "summary": "<p>Humanitarian supplies reaching territory are far below agreed minimum thresholds</p><p>Israel has been choking off aid to Gaza for months, its own military data shows, keeping shipments far below minimum thresholds agreed under Donald Trump’s plan for the territory.</p><p>That 20-point agreement ",
       "source": "The Guardian — Middle East",
       "link": "https://www.theguardian.com/world/ng-interactive/2026/dec/24/shelter-water-health-food-security-disaster-data-israel-aid-gaza",
       "importance": "medium",
       "pubDate": "Thu, 24 Dec 2026 10:28:57 GMT"
-    },
-    {
-      "title": "U.S. and China agree to extend their trade truce for 6 months",
-      "summary": "The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China's rare earth elements that are essential to the manufacturing of products ranging from electric vehicles to fighter jets and missiles.",
-      "source": "NPR World",
-      "link": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
-      "importance": "medium",
-      "pubDate": "Thu, 24 Dec 2026 01:33:05 -0500"
     },
     {
       "title": "Ex-Syrian military police chief sentenced to death over Saydnaya prison torture",
@@ -150,60 +198,12 @@
       "pubDate": "Wed, 23 Dec 2026 13:44:37 GMT"
     },
     {
-      "title": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
-      "summary": "Trump and Eisenkot say they don't plan to strike Iran any time soon. And, a major winter storm will complicate what FAA says may be the busiest Christmas travel week in decades.",
-      "source": "NPR World",
-      "link": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
-      "importance": "medium",
-      "pubDate": "Wed, 23 Dec 2026 07:14:37 -0500"
-    },
-    {
       "title": "Eisenkot meeting shows Trump ready to move on from Netanyahu",
       "summary": "<p>Having backed Israel’s former PM in election, Trump talked of him in past tense while hosting ‘other guy’ at Mar-a-Lago</p><p>Donald Trump’s first meeting as president with an Israeli prime minister other than Benjamin Netanyahu has the potential to define the final two years of his presidency.</",
       "source": "The Guardian — Middle East",
       "link": "https://www.theguardian.com/world/2026/dec/23/gadi-eisenkot-donald-trump-meeting-netanyahu-israel",
       "importance": "medium",
       "pubDate": "Wed, 23 Dec 2026 11:55:29 GMT"
-    },
-    {
-      "title": "Former U.S. ambassador to Israel on Gadi Eisenkot's meeting with Trump",
-      "summary": "NPR's Leila Fadel speaks with Daniel Shapiro, former U.S. ambassador to Israel, about Tuesday's meeting between President Trump and new Israeli Prime Minister Gadi Eisenkot in Mar-a-Lago.",
-      "source": "NPR World",
-      "link": "https://www.npr.org/2026/12/23/nx-s1-6088894/former-u-s-ambassador-to-israel-on-gadi-eisenkots-meeting-with-trump",
-      "importance": "medium",
-      "pubDate": "Wed, 23 Dec 2026 04:41:29 -0500"
-    },
-    {
-      "title": "Cold weather inflicts more misery on Gaza - in pictures",
-      "summary": "<p>Palestinians are facing harsh winter conditions on top of their routine struggle to secure basic necessities such as shelter materials and heating fuel. Shortages of spare parts are also making it difficult for engineers to carry out essential work on water and sanitation systems</p><ul><li><p><a",
-      "source": "The Guardian — Middle East",
-      "link": "https://www.theguardian.com/world/gallery/2026/dec/23/cold-weather-winter-gaza-in-photos",
-      "importance": "medium",
-      "pubDate": "Wed, 23 Dec 2026 09:00:27 GMT"
-    },
-    {
-      "title": "Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot",
-      "summary": "<p>US president welcomes new Israeli prime minister to Mar-a-Lago, with private discussions also addressing US aid</p><ul><li><p><a href=\"https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates\">US politics: live ",
-      "source": "The Guardian — Middle East",
-      "link": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
-      "importance": "medium",
-      "pubDate": "Wed, 23 Dec 2026 00:57:38 GMT"
-    },
-    {
-      "title": "12-day-old boy dies in Gaza as UN says Eisenkot government still blocking aid",
-      "summary": "<p>Ministers in new Israeli government have acknowledged ‘human tragedy’ but envoy says essential goods still denied</p><ul><li><p><a href=\"https://www.theguardian.com/world/gallery/2026/dec/23/cold-weather-winter-gaza-in-photos\">Cold weather inflicts more misery on Gaza - in pictures</a></p></li></",
-      "source": "The Guardian — Middle East",
-      "link": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
-      "importance": "medium",
-      "pubDate": "Tue, 22 Dec 2026 18:01:51 GMT"
-    },
-    {
-      "title": "Houthis and Yemen government trade blame after strike kills 17",
-      "summary": "The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area.",
-      "source": "BBC Middle East",
-      "link": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&amp;at_campaign=rss",
-      "importance": "medium",
-      "pubDate": "Tue, 22 Dec 2026 17:11:51 GMT"
     }
   ]
 }
