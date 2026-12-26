@@ -1,33 +1,73 @@
 {
-  "generated": "2026-12-25T17:26:46.261Z",
-  "date": "Friday, December 25, 2026",
+  "generated": "2026-12-26T16:43:27.744Z",
+  "date": "Saturday, December 26, 2026",
   "storyCount": 25,
   "feedsChecked": 7,
   "feedsSucceeded": 7,
   "stories": [
     {
-      "title": "Finland says it likely shot down an armed Russian cruise missile",
-      "summary": "Finland summons Russia’s ambassador as its president says there is no evidence the country was deliberately targeted.",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
+      "title": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
+      "summary": "<p>People flee overnight as Iran-aligned group takes control of strategic Mount al-Arous which overlooks besieged city</p><p>A Houthi drone strike killed seven civilians and wounded 60 others at a school hosting displaced people in the Yemeni city of Taiz, Yemeni government authorities said.</p><p>T",
+      "source": "The Guardian — Middle East",
+      "link": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
       "importance": "medium",
-      "pubDate": "Fri, 25 Dec 2026 15:10:00 +0000"
+      "pubDate": "Sat, 26 Dec 2026 16:23:08 GMT"
     },
     {
-      "title": "Pope Leo laments suffering in Gaza, Sudan, Ukraine in Christmas blessing",
-      "summary": "The pope also decries the threat of AI and people's 'thirst for profit and success' instead of building together.",
+      "title": "Hezbollah supporters block Beirut airport road as protests resume",
+      "summary": "Travellers were forced to haul their luggage on foot as Hezbollah supporters blocked roads leading to Beirut’s airport.",
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/25/pope-leo-laments-suffering-in-gaza-sudan-ukraine-in-christmas-blessing?traffic_source=rss",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss",
       "importance": "medium",
-      "pubDate": "Fri, 25 Dec 2026 14:29:32 +0000"
+      "pubDate": "Sat, 26 Dec 2026 15:42:01 +0000"
     },
     {
-      "title": "Russia says ceasefire holding as both sides report thousands of violations",
-      "summary": "Ukraine reports 4,000 kamikaze drones in 24 hours as Russia accuses Kyiv of over 3,000 Christmas truce violations.",
+      "title": "Jerusalem Daily: Israeli officer tells class to shoot Palestinian children",
+      "summary": "An Israeli reservist is filmed telling trainees they must be willing to shoot Palestinian children as young as four.",
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/jerusalem-daily-israeli-officer-tells-class-to-shoot-palestinian-children?traffic_source=rss",
       "importance": "medium",
-      "pubDate": "Fri, 25 Dec 2026 13:23:27 +0000"
+      "pubDate": "Sat, 26 Dec 2026 15:05:29 +0000"
+    },
+    {
+      "title": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
+      "summary": "The number of people killed in Israeli attacks across Gaza since last year's 'ceasefire' has exceeded 1,830.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Sat, 26 Dec 2026 13:13:59 +0000"
+    },
+    {
+      "title": "Iraq tightens security across Baghdad as Iran-backed fighters issue threats",
+      "summary": "Interior minister orders security units to deploy after Kataib Hezbollah threatened United States embassy.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Sat, 26 Dec 2026 12:38:46 +0000"
+    },
+    {
+      "title": "What’s happening along the Sudan-Ethiopia border?",
+      "summary": "Sudan accuses Ethiopia of targeting its territory through the RSF. Addis Ababa rejects the claim, calling for ceasefire.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Sat, 26 Dec 2026 09:48:32 +0000"
+    },
+    {
+      "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+      "summary": "Russia has struck Kyiv with missiles soon after a Christmas ceasefire ended, taking out the water supply in large parts of the city.",
+      "source": "NPR World",
+      "link": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+      "importance": "medium",
+      "pubDate": "Sat, 26 Dec 2026 04:09:57 -0500"
+    },
+    {
+      "title": "I dreamed of escaping Gaza to study in the UK. Now my success will show the potential of young Palestinians | Hassan Abo Qamar",
+      "summary": "<p>I told my friend Ahmed we were once again aiming for a goal beyond the sky. Yes, he replied, but this time our goal was to succeed, not just to survive</p><p>In October this year, I enrolled as a student at the Islamic University of Gaza. I registered for my course in electrical engineering in a ",
+      "source": "The Guardian — Middle East",
+      "link": "https://www.theguardian.com/commentisfree/2026/dec/26/dreamed-escaping-gaza-study-uk-potential-young-palestinians",
+      "importance": "medium",
+      "pubDate": "Sat, 26 Dec 2026 07:00:16 GMT"
     },
     {
       "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
@@ -36,62 +76,6 @@
       "link": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
       "importance": "medium",
       "pubDate": "Fri, 25 Dec 2026 07:21:37 -0500"
-    },
-    {
-      "title": "Gaza’s widows: Between motherhood, trauma and endless responsibilities",
-      "summary": "Palestinian women who survived deadly Israeli attacks struggle to provide for children while also coping with trauma.",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/features/2026/12/25/gazas-widows-between-motherhood-trauma-and-endless-responsibilities?traffic_source=rss",
-      "importance": "medium",
-      "pubDate": "Fri, 25 Dec 2026 12:05:58 +0000"
-    },
-    {
-      "title": "‘We pray to stop war’: Gaza’s Christians mark Christmas amid uncertainty",
-      "summary": "Gaza's small Christian community prays for normal life as dozens gather at Holy Family Church amid Israeli attacks.",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/25/we-pray-to-stop-war-gazas-christians-mark-christmas-amid-uncertainty?traffic_source=rss",
-      "importance": "medium",
-      "pubDate": "Fri, 25 Dec 2026 11:32:57 +0000"
-    },
-    {
-      "title": "What’s behind Russian workers’ deaths at Bangladesh’s nuclear power plant?",
-      "summary": "Police say 51 Russians, including three this month, associated with $13bn Rooppur nuclear project have died since 2017.",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/25/whats-behind-russian-workers-deaths-at-bangladeshs-nuclear-power-plant?traffic_source=rss",
-      "importance": "medium",
-      "pubDate": "Fri, 25 Dec 2026 11:17:31 +0000"
-    },
-    {
-      "title": "Anger after Israeli officers take selfie with unconscious Palestinian woman",
-      "summary": "A viral photo of Israeli border police officers with a slumped Palestinian woman renews scrutiny of abusive posts.",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/25/whats-behind-a-viral-photo-israeli-officers-took-with-elderly-palestinian?traffic_source=rss",
-      "importance": "medium",
-      "pubDate": "Fri, 25 Dec 2026 10:37:24 +0000"
-    },
-    {
-      "title": "Israel finds its military most likely killed captive soldier in Gaza",
-      "summary": "Sergeant Tamir Nimrodi was killed on October 9, 2023, during indiscriminate bombing of Gaza by Israeli forces.",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss",
-      "importance": "medium",
-      "pubDate": "Fri, 25 Dec 2026 09:54:06 +0000"
-    },
-    {
-      "title": "The language of Jesus, on the lips of Syria’s children",
-      "summary": "In Syria's mountains, Christians and Muslims are striving to keep their shared language alive.",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/features/longform/2026/12/25/the-language-of-jesus-on-the-lips-of-syrias-children?traffic_source=rss",
-      "importance": "medium",
-      "pubDate": "Fri, 25 Dec 2026 09:28:42 +0000"
-    },
-    {
-      "title": "Syrians celebrate Christmas amid instability",
-      "summary": "Christian Syrians celebrate Christmas in Damascus, hoping for peace and stability",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/syrians-celebrate-christmas-amid-instability?traffic_source=rss",
-      "importance": "medium",
-      "pubDate": "Fri, 25 Dec 2026 09:00:52 +0000"
     },
     {
       "title": "Alarm at US building new Jerusalem embassy on Palestinian land",
@@ -110,8 +94,8 @@
       "pubDate": "Fri, 25 Dec 2026 05:00:45 GMT"
     },
     {
-      "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
-      "summary": "Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire. It is the first of three 48-hour holiday pauses planned, with others set for New Year's and Orthodox Christmas.",
+      "title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
+      "summary": "The ceasefire was scheduled to run from Wednesday to Friday, Christmas Day. Two more 48-hour ceasefires are planned for New Year's and Orthodox Christmas.",
       "source": "NPR World",
       "link": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
       "importance": "medium",
@@ -204,6 +188,22 @@
       "link": "https://www.theguardian.com/world/2026/dec/23/gadi-eisenkot-donald-trump-meeting-netanyahu-israel",
       "importance": "medium",
       "pubDate": "Wed, 23 Dec 2026 11:55:29 GMT"
+    },
+    {
+      "title": "Cold weather inflicts more misery on Gaza - in pictures",
+      "summary": "<p>Palestinians are facing harsh winter conditions on top of their routine struggle to secure basic necessities such as shelter materials and heating fuel. Shortages of spare parts are also making it difficult for engineers to carry out essential work on water and sanitation systems</p><ul><li><p><a",
+      "source": "The Guardian — Middle East",
+      "link": "https://www.theguardian.com/world/gallery/2026/dec/23/cold-weather-winter-gaza-in-photos",
+      "importance": "medium",
+      "pubDate": "Wed, 23 Dec 2026 09:00:27 GMT"
+    },
+    {
+      "title": "Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot",
+      "summary": "<p>US president welcomes new Israeli prime minister to Mar-a-Lago, with private discussions also addressing US aid</p><ul><li><p><a href=\"https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates\">US politics: live ",
+      "source": "The Guardian — Middle East",
+      "link": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
+      "importance": "medium",
+      "pubDate": "Wed, 23 Dec 2026 00:57:38 GMT"
     }
   ]
 }
