@@ -1,25 +1,97 @@
 {
-  "generated": "2026-12-28T21:15:57.911Z",
-  "date": "Monday, December 28, 2026",
+  "generated": "2026-12-29T18:25:44.197Z",
+  "date": "Tuesday, December 29, 2026",
   "storyCount": 25,
   "feedsChecked": 7,
   "feedsSucceeded": 7,
   "stories": [
     {
-      "title": "Yemeni army commander leading troops against Houthis killed in Taiz",
-      "summary": "Major-General Hamdi Shukri was described as 'leading the battle to break the siege of Taiz' by the Yemeni presidency.",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz?traffic_source=rss",
+      "title": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim",
+      "summary": "<p>Death toll still rising since Gadi Eisenkot took power, with about 85 killed in airstrikes and shootings since 10 December</p><p>More than 75,000 Palestinians have been killed in Gaza since 2023, with about 85 people dying in airstrikes, bombardments and shootings since Israel’s new prime ministe",
+      "source": "The Guardian — Middle East",
+      "link": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
       "importance": "medium",
-      "pubDate": "Mon, 28 Dec 2026 20:23:58 +0000"
+      "pubDate": "Tue, 29 Dec 2026 16:58:14 GMT"
     },
     {
-      "title": "Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland",
-      "summary": "Russian president tells Finnish counterpart a cruise missile crossed into Finland last week in 'unintentional' incident.",
+      "title": "10-year-old Palestinian girl killed by Israeli gunfire in Gaza",
+      "summary": "A 10-year-old Palestinian girl, Rawan al-Marnakh, has been killed by Israeli gunfire in northern Gaza.",
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/10-year-old-palestinian-girl-killed-by-israeli-gunfire-in-gaza?traffic_source=rss",
       "importance": "medium",
-      "pubDate": "Mon, 28 Dec 2026 18:15:48 +0000"
+      "pubDate": "Tue, 29 Dec 2026 16:39:01 +0000"
+    },
+    {
+      "title": "Finland boosts air defences after shooting down Russian missile",
+      "summary": "NATO member Finland buys $85m advanced drone detection radar after intercepting Russian missile.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Tue, 29 Dec 2026 15:53:32 +0000"
+    },
+    {
+      "title": "Gaza photographer: Wedding photos become reminders of life cut short",
+      "summary": "Gaza photographer Lina al-Agha’s wedding photos have become memorials to lives cut short.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/gaza-photographer-wedding-photos-become-reminders-of-life-cut-short?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Tue, 29 Dec 2026 15:50:54 +0000"
+    },
+    {
+      "title": "Iran sees ‘misunderstandings’ with Baghdad on militia control",
+      "summary": "Tensions have risen as Iraq attempts to disarm powerful Iran-backed armed groups, including Kataib Hezbollah.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/29/iran-sees-misunderstandings-with-baghdad-on-militia-control?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Tue, 29 Dec 2026 15:32:13 +0000"
+    },
+    {
+      "title": "Israeli former PM Bennett submits bill to designate Qatar as ‘enemy state’",
+      "summary": "Naftali Bennet claims Qatar is running a worldwide propaganda campaign against Israel, but offers no evidence.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/29/israeli-former-pm-bennett-submits-bill-to-designate-qatar-as-enemy-state?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Tue, 29 Dec 2026 13:03:00 +0000"
+    },
+    {
+      "title": "Lebanon’s second airport brings optimism over potential economic boost",
+      "summary": "Locals have high hopes that opening of Rene Moawad International Airport will help underserved region.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/features/2026/12/29/lebanons-second-airport-brings-optimism-over-potential-economic-boost?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Tue, 29 Dec 2026 13:00:27 +0000"
+    },
+    {
+      "title": "Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading",
+      "summary": "New Polymarket accounts bet on U.S. attack on Cuba hours before the missiles hit, and then withdraw profits \"into the wind,\" analyst says",
+      "source": "NPR World",
+      "link": "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading",
+      "importance": "medium",
+      "pubDate": "Tue, 29 Dec 2026 05:00:00 -0500"
+    },
+    {
+      "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000",
+      "summary": "The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday. Israel says that it's targeting Hamas and other militants who pose a threat and responding to ceasefire violations.",
+      "source": "NPR World",
+      "link": "https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza",
+      "importance": "medium",
+      "pubDate": "Tue, 29 Dec 2026 01:57:28 -0500"
+    },
+    {
+      "title": "Putin admits Russian missile crossed into Finland in an 'unintentional' incident",
+      "summary": "Russia's President Vladimir Putin said the missile crossed into Finland last week due to a \"technical malfunction\" in a rare admission for the usually defiant Russian leader.",
+      "source": "NPR World",
+      "link": "https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile",
+      "importance": "medium",
+      "pubDate": "Tue, 29 Dec 2026 01:29:50 -0500"
+    },
+    {
+      "title": "‘Shut in that dark room, I lost track of time’: the women abducted and raped in revenge against Assad’s regime",
+      "summary": "<p>A Guardian investigation reveals systematic reprisals, sexual violence and efforts to convert women from the Alawite minority since the overthrow of the Syrian president in 2024</p><p>Sitting in a hidden location, Rana* has an inscrutable expression, her eyes turned towards some indefinite point ",
+      "source": "The Guardian — Middle East",
+      "link": "https://www.theguardian.com/global-development/2026/dec/29/women-kidnapped-raped-syria-alawite-minority-assad-regime",
+      "importance": "medium",
+      "pubDate": "Tue, 29 Dec 2026 05:00:40 GMT"
     },
     {
       "title": "Iran dismisses leaked US talks proposal as spin before ‘another attack’",
@@ -30,38 +102,6 @@
       "pubDate": "Mon, 28 Dec 2026 17:16:46 GMT"
     },
     {
-      "title": "A happy memory turned into an obituary: The wedding photos of Gaza",
-      "summary": "Gaza photographer captures wedding joy, but some of her photographs later become tributes to husbands killed during war.",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/28/a-happy-memory-turned-into-an-obituary-the-wedding-photos-of-gaza?traffic_source=rss",
-      "importance": "medium",
-      "pubDate": "Mon, 28 Dec 2026 16:53:12 +0000"
-    },
-    {
-      "title": "Al Jazeera visits a cafe overlooking the battle for Hormuz",
-      "summary": "Al Jazeera’s Malik Traina visits a cafe where tourists are flocking for a front-row seat of the Strait of Hormuz.",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/al-jazeera-visits-a-cafe-overlooking-the-battle-for-hormuz?traffic_source=rss",
-      "importance": "medium",
-      "pubDate": "Mon, 28 Dec 2026 16:45:53 +0000"
-    },
-    {
-      "title": "Did Cuba’s missiles, drones really pose a threat to the US?",
-      "summary": "Experts note no evidence has been presented to back up US claims that Havana possesses offensive drone capabilities.",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/28/did-cubas-missiles-drones-really-pose-a-threat-to-the-us?traffic_source=rss",
-      "importance": "medium",
-      "pubDate": "Mon, 28 Dec 2026 16:06:56 +0000"
-    },
-    {
-      "title": "Jerusalem Daily: political divisions spill into Israeli classrooms",
-      "summary": "A teacher’s remarks about Arabs and anti-government protests have sparked a brawl between students in Israel.",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/jerusalem-daily-political-divisions-spill-into-israeli-classrooms?traffic_source=rss",
-      "importance": "medium",
-      "pubDate": "Mon, 28 Dec 2026 14:55:28 +0000"
-    },
-    {
       "title": "Israeli court upholds detention of Palestinian peace activist without trial",
       "summary": "<p>Civil society groups have criticised arrest of Mahdi Tounsi, who will remain in jail in harsh conditions</p><p>A judge in Israel has rejected an attempt to overturn a six-month administrative detention order against the Palestinian student peace activist Mahdi Tounsi, allowing for him to remain <",
       "source": "The Guardian — Middle East",
@@ -70,36 +110,12 @@
       "pubDate": "Mon, 28 Dec 2026 13:02:52 GMT"
     },
     {
-      "title": "U.S. launched strike on Cuba. And, Megaspeed charged for alleged illegal chip transfers",
-      "summary": "President Trump said the military strike against Cuba eliminated its drone and missile program. And, Megaspeed faces charges over alleged illegal chip transfers.",
-      "source": "NPR World",
-      "link": "https://www.npr.org/2026/12/28/g-s1-161274/up-first-newsletter-trump-cuba-strikes-megaspeed-nvidia-eisenkot-israel",
-      "importance": "medium",
-      "pubDate": "Mon, 28 Dec 2026 07:24:34 -0500"
-    },
-    {
-      "title": "Trump says 'we're not finished' after U.S. strikes Cuba",
-      "summary": "Trump said the U.S. struck the military facility in Havana to \"eliminate its offensive drone and missile program.\" Cuba's president says the regime seeks to avoid military escalation, but vowed to defend the country.",
-      "source": "NPR World",
-      "link": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
-      "importance": "medium",
-      "pubDate": "Mon, 28 Dec 2026 03:20:42 -0500"
-    },
-    {
       "title": "Monday briefing: ‘It doesn’t feel like a ceasefire’ – the reality of daily life in Gaza",
       "summary": "<p>In today’s newsletter: Behind the headlines about Israel’s three-year military offensive are ordinary people trying to survive. Here, one resident tells their story</p><p>Good morning. <a href=\"https://www.theguardian.com/world/israel-hamas-war\">Israel’s three-year military campaign</a> has made ",
       "source": "The Guardian — Middle East",
       "link": "https://www.theguardian.com/world/2026/dec/28/monday-briefing-it-doesnt-feel-like-a-ceasefire-the-reality-of-daily-life-in-gaza",
       "importance": "medium",
       "pubDate": "Mon, 28 Dec 2026 06:40:12 GMT"
-    },
-    {
-      "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
-      "summary": "The U.S. military is conducting exercises near Cuba, and Cuban President Miguel Díaz-Canel insists his country won't surrender. Relations between the U.S. and Cuba have deteriorated due to increased U.S. sanctions and severe energy restrictions that have limited Cuban oil imports.",
-      "source": "NPR World",
-      "link": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
-      "importance": "medium",
-      "pubDate": "Sun, 27 Dec 2026 16:12:10 -0500"
     },
     {
       "title": "Demonstrators clash with police in violent Israel protests – video",
@@ -188,22 +204,6 @@
       "link": "https://www.theguardian.com/commentisfree/2026/dec/26/dreamed-escaping-gaza-study-uk-potential-young-palestinians",
       "importance": "medium",
       "pubDate": "Sat, 26 Dec 2026 07:00:16 GMT"
-    },
-    {
-      "title": "Alarm at US building new Jerusalem embassy on Palestinian land",
-      "summary": "<p>Landowners’ families fear no change under Gadi Eisenkot after approval of 3,000 homes in occupied West Bank</p><p>Israel has been engaged in the steady appropriation of land owned by Palestinians for decades as part of a pattern of annexation that goes back to 1948.</p><p>There may be no greater ",
-      "source": "The Guardian — Middle East",
-      "link": "https://www.theguardian.com/us-news/2026/dec/25/alarm-at-us-building-new-jerusalem-embassy-on-palestinian-land",
-      "importance": "medium",
-      "pubDate": "Fri, 25 Dec 2026 06:00:44 GMT"
-    },
-    {
-      "title": "So 2026 proved to be a year of reckoning after all – and contained more than a few seeds of hope | Jonathan Freedland",
-      "summary": "<p>Three unwise men – Netanyahu, Orbán and Trump – got their electoral deserts, while populists lost out in Brazil and Serbia. Amid the festive lights, let’s take the wins</p><p>When it comes to following annual traditions, some years are easier than others. I am only partly referring to the festivi",
-      "source": "The Guardian — Middle East",
-      "link": "https://www.theguardian.com/commentisfree/2026/dec/25/2026-reckoning-hope-netanyahu-trump-viktor-orban-brazil-serbia",
-      "importance": "medium",
-      "pubDate": "Fri, 25 Dec 2026 05:00:45 GMT"
     }
   ]
 }
