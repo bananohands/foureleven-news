@@ -1,89 +1,105 @@
 {
-  "generated": "2026-12-29T18:25:44.197Z",
-  "date": "Tuesday, December 29, 2026",
+  "generated": "2026-12-30T18:11:26.090Z",
+  "date": "Wednesday, December 30, 2026",
   "storyCount": 25,
   "feedsChecked": 7,
   "feedsSucceeded": 7,
   "stories": [
+    {
+      "title": "Greetings from Iraq's central marshes, where water is returning after drought",
+      "summary": "After five years of drought, water is returning now, and families and their water buffalo have started to return as well. Migratory birds and local fish will take longer.",
+      "source": "NPR World",
+      "link": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought",
+      "importance": "medium",
+      "pubDate": "Wed, 30 Dec 2026 12:31:40 -0500"
+    },
+    {
+      "title": "How close is Iraq to gaining control over Iran-aligned Kataib Hezbollah?",
+      "summary": "Baghdad and Kataib Hezbollah advance disarmament talks, signalling progress to bring militias under state control.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/30/how-close-iraq-getting-control-over-iran-aligned-kataib-hezbollah?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Wed, 30 Dec 2026 15:56:32 +0000"
+    },
+    {
+      "title": "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire",
+      "summary": "Russian strikes damaged at least three high-rise buildings and a kindergarten in Kyiv.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Wed, 30 Dec 2026 15:31:35 +0000"
+    },
+    {
+      "title": "Expedition to Chernobyl: A Cultural Journey into the Exclusion Zone",
+      "summary": "Forty years after nuclear disaster, a man returns to the exclusion zone to preserve a disappearing culture amid war.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/witness/2026/12/30/expedition-to-chernobyl-a-cultural-journey-into-the-exclusion-zone-2?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Wed, 30 Dec 2026 15:00:00 +0000"
+    },
+    {
+      "title": "Israeli Arab lawmakers complain to Fifa over racist chants at Beitar Jerusalem match",
+      "summary": "<p>Joint List calls for investigation into events at match against Bnei Sakhnin and Israeli FA’s failure to act against anti-Arab incitement</p><p>Israeli Arab lawmakers have formally complained to football’s international governing body, Fifa, after a match in Jerusalem was marred by racist chantin",
+      "source": "The Guardian — Middle East",
+      "link": "https://www.theguardian.com/world/2026/dec/30/israel-beitar-jerusalem-chants-fifa-complaint",
+      "importance": "medium",
+      "pubDate": "Wed, 30 Dec 2026 14:36:14 GMT"
+    },
+    {
+      "title": "Israel joining UNICEF board despite killing more than 20,000 children",
+      "summary": "Israel will join UNICEF’s executive board from January 1st, despite killing nearly 22,000 Palestinian children.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/israel-joining-unicef-board-despite-killing-more-than-20000-children?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Wed, 30 Dec 2026 13:56:46 +0000"
+    },
+    {
+      "title": "‘Houthis of the Caribbean’: Could Cuba threaten shipping as the US claims?",
+      "summary": "Experts say Cuba likely possesses some capability to disrupt shipping lanes but lacks the will to do so.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/30/houthis-of-the-caribbean-could-cuba-threaten-shipping-as-the-us-claims?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Wed, 30 Dec 2026 13:51:50 +0000"
+    },
+    {
+      "title": "Why is Israel joining UNICEF’s board despite killing 21,000 children?",
+      "summary": "Israel joins executive board of UN children's division, sparking outrage over grave violations against children in Gaza.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/30/why-is-israel-joining-unicefs-board-despite-killing-21000-children?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Wed, 30 Dec 2026 12:23:20 +0000"
+    },
+    {
+      "title": "Flydubai co-pilot to stand trial in UAE on hijacking and terrorism charges",
+      "summary": "The co-pilot is accused of planning to crash the plane, which was flying to Israel with more than 170 people on board.",
+      "source": "BBC Middle East",
+      "link": "https://www.bbc.co.uk/news/articles/ckwyydy89njyo?at_medium=RSS&amp;at_campaign=rss",
+      "importance": "medium",
+      "pubDate": "Wed, 30 Dec 2026 12:21:22 GMT"
+    },
+    {
+      "title": "Tensions flare in Beirut as Hezbollah supporters block major roads",
+      "summary": "Major roads in Beirut have reopened following renewed protests by Hezbollah supporters.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/tensions-flare-in-beirut-as-hezbollah-supporters-block-major-roads?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Wed, 30 Dec 2026 12:18:53 +0000"
+    },
+    {
+      "title": "Lebanon’s video game developers on a quest to remake their country",
+      "summary": "<p>A new generation hopes to kickstart a Lebanese indie games industry – and help the world discover more about their beleaguered nation</p><p>A fog rolls over Beirut. The city’s downtown, usually thronged with traffic and joggers, is empty. A streetlight flickers, a monster moans – something is rot",
+      "source": "The Guardian — Middle East",
+      "link": "https://www.theguardian.com/world/2026/dec/30/lebanon-video-game-developers-quest-remake-happily-never-after-al-zaim",
+      "importance": "medium",
+      "pubDate": "Wed, 30 Dec 2026 05:00:11 GMT"
+    },
     {
       "title": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim",
       "summary": "<p>Death toll still rising since Gadi Eisenkot took power, with about 85 killed in airstrikes and shootings since 10 December</p><p>More than 75,000 Palestinians have been killed in Gaza since 2023, with about 85 people dying in airstrikes, bombardments and shootings since Israel’s new prime ministe",
       "source": "The Guardian — Middle East",
       "link": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
       "importance": "medium",
-      "pubDate": "Tue, 29 Dec 2026 16:58:14 GMT"
-    },
-    {
-      "title": "10-year-old Palestinian girl killed by Israeli gunfire in Gaza",
-      "summary": "A 10-year-old Palestinian girl, Rawan al-Marnakh, has been killed by Israeli gunfire in northern Gaza.",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/10-year-old-palestinian-girl-killed-by-israeli-gunfire-in-gaza?traffic_source=rss",
-      "importance": "medium",
-      "pubDate": "Tue, 29 Dec 2026 16:39:01 +0000"
-    },
-    {
-      "title": "Finland boosts air defences after shooting down Russian missile",
-      "summary": "NATO member Finland buys $85m advanced drone detection radar after intercepting Russian missile.",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss",
-      "importance": "medium",
-      "pubDate": "Tue, 29 Dec 2026 15:53:32 +0000"
-    },
-    {
-      "title": "Gaza photographer: Wedding photos become reminders of life cut short",
-      "summary": "Gaza photographer Lina al-Agha’s wedding photos have become memorials to lives cut short.",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/gaza-photographer-wedding-photos-become-reminders-of-life-cut-short?traffic_source=rss",
-      "importance": "medium",
-      "pubDate": "Tue, 29 Dec 2026 15:50:54 +0000"
-    },
-    {
-      "title": "Iran sees ‘misunderstandings’ with Baghdad on militia control",
-      "summary": "Tensions have risen as Iraq attempts to disarm powerful Iran-backed armed groups, including Kataib Hezbollah.",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/29/iran-sees-misunderstandings-with-baghdad-on-militia-control?traffic_source=rss",
-      "importance": "medium",
-      "pubDate": "Tue, 29 Dec 2026 15:32:13 +0000"
-    },
-    {
-      "title": "Israeli former PM Bennett submits bill to designate Qatar as ‘enemy state’",
-      "summary": "Naftali Bennet claims Qatar is running a worldwide propaganda campaign against Israel, but offers no evidence.",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/29/israeli-former-pm-bennett-submits-bill-to-designate-qatar-as-enemy-state?traffic_source=rss",
-      "importance": "medium",
-      "pubDate": "Tue, 29 Dec 2026 13:03:00 +0000"
-    },
-    {
-      "title": "Lebanon’s second airport brings optimism over potential economic boost",
-      "summary": "Locals have high hopes that opening of Rene Moawad International Airport will help underserved region.",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/features/2026/12/29/lebanons-second-airport-brings-optimism-over-potential-economic-boost?traffic_source=rss",
-      "importance": "medium",
-      "pubDate": "Tue, 29 Dec 2026 13:00:27 +0000"
-    },
-    {
-      "title": "Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading",
-      "summary": "New Polymarket accounts bet on U.S. attack on Cuba hours before the missiles hit, and then withdraw profits \"into the wind,\" analyst says",
-      "source": "NPR World",
-      "link": "https://www.npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading",
-      "importance": "medium",
-      "pubDate": "Tue, 29 Dec 2026 05:00:00 -0500"
-    },
-    {
-      "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000",
-      "summary": "The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday. Israel says that it's targeting Hamas and other militants who pose a threat and responding to ceasefire violations.",
-      "source": "NPR World",
-      "link": "https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza",
-      "importance": "medium",
-      "pubDate": "Tue, 29 Dec 2026 01:57:28 -0500"
-    },
-    {
-      "title": "Putin admits Russian missile crossed into Finland in an 'unintentional' incident",
-      "summary": "Russia's President Vladimir Putin said the missile crossed into Finland last week due to a \"technical malfunction\" in a rare admission for the usually defiant Russian leader.",
-      "source": "NPR World",
-      "link": "https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile",
-      "importance": "medium",
-      "pubDate": "Tue, 29 Dec 2026 01:29:50 -0500"
+      "pubDate": "Tue, 29 Dec 2026 21:16:47 GMT"
     },
     {
       "title": "‘Shut in that dark room, I lost track of time’: the women abducted and raped in revenge against Assad’s regime",
@@ -92,6 +108,14 @@
       "link": "https://www.theguardian.com/global-development/2026/dec/29/women-kidnapped-raped-syria-alawite-minority-assad-regime",
       "importance": "medium",
       "pubDate": "Tue, 29 Dec 2026 05:00:40 GMT"
+    },
+    {
+      "title": "Britons detained in Iran sign joint letter by Europeans appealing for help",
+      "summary": "The pair have been held in Iran since January 2025, after being sentenced to 10 years in jail.",
+      "source": "BBC Middle East",
+      "link": "https://www.bbc.co.uk/news/articles/c63ee1yv4gy0o?at_medium=RSS&amp;at_campaign=rss",
+      "importance": "medium",
+      "pubDate": "Mon, 28 Dec 2026 18:24:06 GMT"
     },
     {
       "title": "Iran dismisses leaked US talks proposal as spin before ‘another attack’",
@@ -158,6 +182,14 @@
       "pubDate": "Sun, 27 Dec 2026 16:40:24 GMT"
     },
     {
+      "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+      "summary": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
+      "source": "BBC Middle East",
+      "link": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&amp;at_campaign=rss",
+      "importance": "medium",
+      "pubDate": "Sun, 27 Dec 2026 12:01:12 GMT"
+    },
+    {
       "title": "Beirut flights to resume after street protests stopped air travel",
       "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
       "source": "BBC Middle East",
@@ -166,44 +198,12 @@
       "pubDate": "Sun, 27 Dec 2026 09:18:03 GMT"
     },
     {
-      "title": "Deadlock, denial and disowning war: how international law was undermined in 2026",
-      "summary": "<p>Armed conflicts rose around the world, a new nuclear arms race geared up, and the US joined Israel’s war on Iran </p><p>This was the year we watched the chaos that ensues when those given responsibility to uphold international law decide instead to jettison that half-enforced code of values and s",
-      "source": "The Guardian — Middle East",
-      "link": "https://www.theguardian.com/news/2026/dec/27/deadlock-denial-disowning-war-international-law-2026",
-      "importance": "medium",
-      "pubDate": "Sun, 27 Dec 2026 06:00:43 GMT"
-    },
-    {
-      "title": "Hezbollah says top commander killed in Israeli strike near Beirut",
-      "summary": "<p>Abu Issa killed in first such strike on a senior Hezbollah figure under Israel’s new leadership</p><p>The Israeli military killed Hezbollah’s military ⁠commander south of Beirut, the Iran-backed militant group said on Sunday, the first such strike on a senior Hezbollah figure under Israel’s new l",
-      "source": "The Guardian — Middle East",
-      "link": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
-      "importance": "medium",
-      "pubDate": "Sun, 27 Dec 2026 05:40:00 GMT"
-    },
-    {
-      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-      "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
+      "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+      "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
       "source": "BBC Middle East",
-      "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&amp;at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&amp;at_campaign=rss",
       "importance": "medium",
-      "pubDate": "Sat, 26 Dec 2026 19:03:59 GMT"
-    },
-    {
-      "title": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
-      "summary": "<p>People flee overnight as Iran-aligned group takes control of strategic Mount al-Arous which overlooks besieged city</p><p>A Houthi drone strike killed seven civilians and wounded 60 others at a school hosting displaced people in the Yemeni city of Taiz, Yemeni government authorities said.</p><p>T",
-      "source": "The Guardian — Middle East",
-      "link": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
-      "importance": "medium",
-      "pubDate": "Sat, 26 Dec 2026 16:23:08 GMT"
-    },
-    {
-      "title": "I dreamed of escaping Gaza to study in the UK. Now my success will show the potential of young Palestinians | Hassan Abo Qamar",
-      "summary": "<p>I told my friend Ahmed we were once again aiming for a goal beyond the sky. Yes, he replied, but this time our goal was to succeed, not just to survive</p><p>In October this year, I enrolled as a student at the Islamic University of Gaza. I registered for my course in electrical engineering in a ",
-      "source": "The Guardian — Middle East",
-      "link": "https://www.theguardian.com/commentisfree/2026/dec/26/dreamed-escaping-gaza-study-uk-potential-young-palestinians",
-      "importance": "medium",
-      "pubDate": "Sat, 26 Dec 2026 07:00:16 GMT"
+      "pubDate": "Sun, 27 Dec 2026 09:13:58 GMT"
     }
   ]
 }
