@@ -1,10 +1,162 @@
 {
-  "generated": "2026-12-30T18:11:26.090Z",
-  "date": "Wednesday, December 30, 2026",
+  "generated": "2026-12-31T18:19:12.367Z",
+  "date": "Thursday, December 31, 2026",
   "storyCount": 25,
   "feedsChecked": 7,
   "feedsSucceeded": 7,
   "stories": [
+    {
+      "title": "2026 in review: Wars, elections and the year’s biggest stories",
+      "summary": "From the US raid in Venezuela to its strike on Cuba, the war involving Iran, ongoing genocide in Gaza and the Ukraine.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/2026-year-in-review-biggest-world-news-stories?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Thu, 31 Dec 2026 17:06:28 +0000"
+    },
+    {
+      "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+      "summary": "<p>Brent crude on track to close year 45% higher than at start of 2026 after reports president met national security aides</p><p>Donald Trump has caused a jump in global oil prices after reportedly meeting with US security officials to discuss the possibility of a large-scale assault on Iran in the ",
+      "source": "The Guardian — Middle East",
+      "link": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
+      "importance": "medium",
+      "pubDate": "Thu, 31 Dec 2026 17:05:15 GMT"
+    },
+    {
+      "title": "Al Jazeera staff honour colleague killed in Sudan drone strike",
+      "summary": "Al Jazeera staff have paid tribute to cameraman Eltayib Hassan, who was killed in a drone strike on a hotel in Gedaref,",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-al-jazeera-cameraman-killed-sudan-drone-strike?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Thu, 31 Dec 2026 16:12:15 +0000"
+    },
+    {
+      "title": "Gaza’s children have lost more than any child should – but what can we do? I say we give them an education | Gordon Brown",
+      "summary": "<p>Britain’s Sure Start model of early-years centres might allow children to recapture their childhoods. But it’s a big task and will need funding</p><p>Five-year-old Kawthar has spent almost all of her first years moving from one unsafe refuge in Gaza to another in an attempt by her family to dodge",
+      "source": "The Guardian — Middle East",
+      "link": "https://www.theguardian.com/commentisfree/2026/dec/31/gaza-children-education-britain-sure-start-gordon-brown",
+      "importance": "medium",
+      "pubDate": "Thu, 31 Dec 2026 16:00:01 GMT"
+    },
+    {
+      "title": "MSF France president calls Israel’s UNICEF board seat ‘unacceptable’",
+      "summary": "Isabelle Defourny says the appointment contradicts the UN's mission, as Israel prepares to begin yearlong term.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/31/msf-france-president-calls-israels-unicef-board-seat-unacceptable?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Thu, 31 Dec 2026 15:49:08 +0000"
+    },
+    {
+      "title": "Palestinian-American detained by Israel on hunger strike, says family",
+      "summary": "Hatem Mohtaseb's family have had no contact with him since Sunday and say they have been left in the dark.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/31/palestinian-american-detained-by-israel-on-hunger-strike-says-family?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Thu, 31 Dec 2026 15:44:30 +0000"
+    },
+    {
+      "title": "Iraq to Sudan: 27 Al Jazeera journalists killed since 1996",
+      "summary": "Iraq to Sudan: 27 Al Jazeera journalists killed since 1996",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/iraq-to-sudan-27-al-jazeera-journalists-killed-since-1996?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Thu, 31 Dec 2026 13:48:53 +0000"
+    },
+    {
+      "title": "Palestinian-American goes on hunger strike in Israeli detention",
+      "summary": "<p>Hatem Mohtaseb being held without charge in West Bank prison after visiting family in East Jerusalem</p><p>A Palestinian-American citizen held without charge by Israeli authorities after visiting family in East Jerusalem is on hunger strike in protest at his detention and “very bad conditions” in",
+      "source": "The Guardian — Middle East",
+      "link": "https://www.theguardian.com/world/2026/dec/31/palestinian-american-goes-on-hunger-strike-in-israeli-detention",
+      "importance": "medium",
+      "pubDate": "Thu, 31 Dec 2026 13:24:24 GMT"
+    },
+    {
+      "title": "Yemeni parties demand UN action after Houthi attack kills two in Taiz",
+      "summary": "Political bloc says Houthi attack hit residential areas in besieged Taiz, killing two and wounding at least 47.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/31/yemeni-parties-demand-un-action-after-houthi-attack-kills-two-in-taiz?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Thu, 31 Dec 2026 12:59:41 +0000"
+    },
+    {
+      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+      "source": "BBC Middle East",
+      "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&amp;at_campaign=rss",
+      "importance": "medium",
+      "pubDate": "Thu, 31 Dec 2026 12:33:17 GMT"
+    },
+    {
+      "title": "Turkish football fans set to unite at New Year’s march for Gaza in Istanbul",
+      "summary": "Pro-Palestinian flags and banners have become a regular sight in Turkish stadiums amid Israel's genocidal war on Gaza.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/sports/2026/12/31/turkish-football-fans-set-to-unite-at-new-years-march-for-gaza-in-istanbul?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Thu, 31 Dec 2026 12:29:02 +0000"
+    },
+    {
+      "title": "Tehran says scientists assassinated: Israel’s history of killings in Iran",
+      "summary": "Assassinations mark the continuation of Israel’s covert operations, alongside open conflict.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/31/iran-says-scientists-assassinated-how-israel-carried-out-killings-in-iran?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Thu, 31 Dec 2026 12:12:55 +0000"
+    },
+    {
+      "title": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack",
+      "summary": "<p>Foreign minister says Iranian forces are more prepared for war than at any time since conflict began in February</p><p>Iran has said it is “locked and loaded” and ready to wage war if Donald Trump goes ahead with reported plans for a major attack to force Tehran back to the negotiating table on t",
+      "source": "The Guardian — Middle East",
+      "link": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
+      "importance": "medium",
+      "pubDate": "Thu, 31 Dec 2026 11:43:09 GMT"
+    },
+    {
+      "title": "Turkiye expects return to F-35 programme after removal of S-400s",
+      "summary": "Ankara says it expects US to lift sanctions, restrictions on Turkiye after Russia's S-400 systems left the country.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/31/turkiye-expects-return-to-f-35-programme-after-removal-of-s-400s?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Thu, 31 Dec 2026 11:29:04 +0000"
+    },
+    {
+      "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+      "summary": "Following a 48-hour ceasefire around Christmas last week, another two-day truce started at midnight Moscow time. A third holiday ceasefire is set to last from Jan. 6 to Jan. 8 for Orthodox Christmas.",
+      "source": "NPR World",
+      "link": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
+      "importance": "medium",
+      "pubDate": "Thu, 31 Dec 2026 04:56:52 -0500"
+    },
+    {
+      "title": "Rehearsals for a Revolution review – powerfully personal picture of Iranian history",
+      "summary": "<p>Pegah Ahangarani marks the failed uprisings since 1979 with five poignant moments from her own life and family – up to the anticlimactic ‘freedom’ of her current life in the UK</p><p>UK-based Iranian actor turned film-maker Pegah Ahangarani has directed a poignant, personal documentary; it is acc",
+      "source": "The Guardian — Middle East",
+      "link": "https://www.theguardian.com/film/2026/dec/31/rehearsals-for-a-revolution-review-pegah-ahangarani-iran",
+      "importance": "medium",
+      "pubDate": "Thu, 31 Dec 2026 07:00:46 GMT"
+    },
+    {
+      "title": "Democrats must bring Trump to heel before he sinks the world deeper into the quagmire of his wars | Simon Tisdall",
+      "summary": "<p>Trump knows he will have to act in the new year, as his catastrophic actions in Iran and Cuba continue to blight the world. He must be forced into a truce – before it’s too late</p><p>Foolish Donald Trump is belatedly learning the perils of presidential overreach. Desperate attempts by the US lea",
+      "source": "The Guardian — Middle East",
+      "link": "https://www.theguardian.com/commentisfree/2026/dec/31/trump-cuba-iran-war-disaster-2027-democrats",
+      "importance": "medium",
+      "pubDate": "Thu, 31 Dec 2026 07:00:43 GMT"
+    },
+    {
+      "title": "‘51 years’ of US-Iran tension: why Trump’s timeline has shifted",
+      "summary": "<p>President believes hostility stretches back before Islamic revolution – and oil appears to have much to do with it</p><p>At face value, it’s just a number.</p><p>But the discrepancy between 47 and 51 may reveal something important about Donald Trump’s attitude towards Iran, and the nature and roo",
+      "source": "The Guardian — Middle East",
+      "link": "https://www.theguardian.com/world/2026/dec/31/trump-iran-us-president-timeline",
+      "importance": "medium",
+      "pubDate": "Thu, 31 Dec 2026 05:00:40 GMT"
+    },
+    {
+      "title": "Yemen’s Houthis claim attacks on Saudi ports, airport and power station",
+      "summary": "<p>British maritime agency reported tanker being struck by projectile at refinery on ⁠Red Sea coast</p><p>Yemen’s Iran-aligned Houthis have attacked ⁠four sites in ​Saudi Arabia, including two ports, they said on Wednesday, hours after a British maritime agency reported a tanker had been struck by a",
+      "source": "The Guardian — Middle East",
+      "link": "https://www.theguardian.com/world/2026/dec/30/yemens-houthis-attack-saudi-ports-airport-and-power-station",
+      "importance": "medium",
+      "pubDate": "Wed, 30 Dec 2026 22:30:00 GMT"
+    },
     {
       "title": "Greetings from Iraq's central marshes, where water is returning after drought",
       "summary": "After five years of drought, water is returning now, and families and their water buffalo have started to return as well. Migratory birds and local fish will take longer.",
@@ -12,30 +164,6 @@
       "link": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought",
       "importance": "medium",
       "pubDate": "Wed, 30 Dec 2026 12:31:40 -0500"
-    },
-    {
-      "title": "How close is Iraq to gaining control over Iran-aligned Kataib Hezbollah?",
-      "summary": "Baghdad and Kataib Hezbollah advance disarmament talks, signalling progress to bring militias under state control.",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/30/how-close-iraq-getting-control-over-iran-aligned-kataib-hezbollah?traffic_source=rss",
-      "importance": "medium",
-      "pubDate": "Wed, 30 Dec 2026 15:56:32 +0000"
-    },
-    {
-      "title": "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire",
-      "summary": "Russian strikes damaged at least three high-rise buildings and a kindergarten in Kyiv.",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss",
-      "importance": "medium",
-      "pubDate": "Wed, 30 Dec 2026 15:31:35 +0000"
-    },
-    {
-      "title": "Expedition to Chernobyl: A Cultural Journey into the Exclusion Zone",
-      "summary": "Forty years after nuclear disaster, a man returns to the exclusion zone to preserve a disappearing culture amid war.",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/witness/2026/12/30/expedition-to-chernobyl-a-cultural-journey-into-the-exclusion-zone-2?traffic_source=rss",
-      "importance": "medium",
-      "pubDate": "Wed, 30 Dec 2026 15:00:00 +0000"
     },
     {
       "title": "Israeli Arab lawmakers complain to Fifa over racist chants at Beitar Jerusalem match",
@@ -46,44 +174,12 @@
       "pubDate": "Wed, 30 Dec 2026 14:36:14 GMT"
     },
     {
-      "title": "Israel joining UNICEF board despite killing more than 20,000 children",
-      "summary": "Israel will join UNICEF’s executive board from January 1st, despite killing nearly 22,000 Palestinian children.",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/israel-joining-unicef-board-despite-killing-more-than-20000-children?traffic_source=rss",
-      "importance": "medium",
-      "pubDate": "Wed, 30 Dec 2026 13:56:46 +0000"
-    },
-    {
-      "title": "‘Houthis of the Caribbean’: Could Cuba threaten shipping as the US claims?",
-      "summary": "Experts say Cuba likely possesses some capability to disrupt shipping lanes but lacks the will to do so.",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/30/houthis-of-the-caribbean-could-cuba-threaten-shipping-as-the-us-claims?traffic_source=rss",
-      "importance": "medium",
-      "pubDate": "Wed, 30 Dec 2026 13:51:50 +0000"
-    },
-    {
-      "title": "Why is Israel joining UNICEF’s board despite killing 21,000 children?",
-      "summary": "Israel joins executive board of UN children's division, sparking outrage over grave violations against children in Gaza.",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/30/why-is-israel-joining-unicefs-board-despite-killing-21000-children?traffic_source=rss",
-      "importance": "medium",
-      "pubDate": "Wed, 30 Dec 2026 12:23:20 +0000"
-    },
-    {
       "title": "Flydubai co-pilot to stand trial in UAE on hijacking and terrorism charges",
       "summary": "The co-pilot is accused of planning to crash the plane, which was flying to Israel with more than 170 people on board.",
       "source": "BBC Middle East",
       "link": "https://www.bbc.co.uk/news/articles/ckwyydy89njyo?at_medium=RSS&amp;at_campaign=rss",
       "importance": "medium",
       "pubDate": "Wed, 30 Dec 2026 12:21:22 GMT"
-    },
-    {
-      "title": "Tensions flare in Beirut as Hezbollah supporters block major roads",
-      "summary": "Major roads in Beirut have reopened following renewed protests by Hezbollah supporters.",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/tensions-flare-in-beirut-as-hezbollah-supporters-block-major-roads?traffic_source=rss",
-      "importance": "medium",
-      "pubDate": "Wed, 30 Dec 2026 12:18:53 +0000"
     },
     {
       "title": "Lebanon’s video game developers on a quest to remake their country",
@@ -108,102 +204,6 @@
       "link": "https://www.theguardian.com/global-development/2026/dec/29/women-kidnapped-raped-syria-alawite-minority-assad-regime",
       "importance": "medium",
       "pubDate": "Tue, 29 Dec 2026 05:00:40 GMT"
-    },
-    {
-      "title": "Britons detained in Iran sign joint letter by Europeans appealing for help",
-      "summary": "The pair have been held in Iran since January 2025, after being sentenced to 10 years in jail.",
-      "source": "BBC Middle East",
-      "link": "https://www.bbc.co.uk/news/articles/c63ee1yv4gy0o?at_medium=RSS&amp;at_campaign=rss",
-      "importance": "medium",
-      "pubDate": "Mon, 28 Dec 2026 18:24:06 GMT"
-    },
-    {
-      "title": "Iran dismisses leaked US talks proposal as spin before ‘another attack’",
-      "summary": "<p>Tehran says US attack on Cuba another example of Trump’s disregard for international law over use of force</p><ul><li><p><a href=\"https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates\">US attacks Cuba – live updates</a></p></li></ul><p>The le",
-      "source": "The Guardian — Middle East",
-      "link": "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks",
-      "importance": "medium",
-      "pubDate": "Mon, 28 Dec 2026 17:16:46 GMT"
-    },
-    {
-      "title": "Israeli court upholds detention of Palestinian peace activist without trial",
-      "summary": "<p>Civil society groups have criticised arrest of Mahdi Tounsi, who will remain in jail in harsh conditions</p><p>A judge in Israel has rejected an attempt to overturn a six-month administrative detention order against the Palestinian student peace activist Mahdi Tounsi, allowing for him to remain <",
-      "source": "The Guardian — Middle East",
-      "link": "https://www.theguardian.com/world/2026/dec/28/israel-detention-palestinian-activist-mahdi-tounsi",
-      "importance": "medium",
-      "pubDate": "Mon, 28 Dec 2026 13:02:52 GMT"
-    },
-    {
-      "title": "Monday briefing: ‘It doesn’t feel like a ceasefire’ – the reality of daily life in Gaza",
-      "summary": "<p>In today’s newsletter: Behind the headlines about Israel’s three-year military offensive are ordinary people trying to survive. Here, one resident tells their story</p><p>Good morning. <a href=\"https://www.theguardian.com/world/israel-hamas-war\">Israel’s three-year military campaign</a> has made ",
-      "source": "The Guardian — Middle East",
-      "link": "https://www.theguardian.com/world/2026/dec/28/monday-briefing-it-doesnt-feel-like-a-ceasefire-the-reality-of-daily-life-in-gaza",
-      "importance": "medium",
-      "pubDate": "Mon, 28 Dec 2026 06:40:12 GMT"
-    },
-    {
-      "title": "Demonstrators clash with police in violent Israel protests – video",
-      "summary": "<p>Protests in Tel Aviv have led to a clash with police and blocked a major highway. Benjamin Netanyahu has told supporters to continue demonstrations until the new government falls. Israel's new prime minister, Gadi Eisenkot, has pledged ‘firm action against those who resort to violence, injure peo",
-      "source": "The Guardian — Middle East",
-      "link": "https://www.theguardian.com/world/video/2026/dec/27/demonstrators-clash-with-police-in-violent-israel-protests-video",
-      "importance": "medium",
-      "pubDate": "Sun, 27 Dec 2026 18:22:59 GMT"
-    },
-    {
-      "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
-      "summary": "<p>Officials said arms store was among targets in Bekaa region, one day after killing of Hezbollah’s military commander</p><p>Israel has launched a wave of airstrikes in Lebanon’s eastern Bekaa region, a Hezbollah stronghold, in a further escalation of Israeli military action in Lebanon since Gadi E",
-      "source": "The Guardian — Middle East",
-      "link": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
-      "importance": "medium",
-      "pubDate": "Sun, 27 Dec 2026 18:18:58 GMT"
-    },
-    {
-      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
-      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-      "source": "BBC Middle East",
-      "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&amp;at_campaign=rss",
-      "importance": "medium",
-      "pubDate": "Sun, 27 Dec 2026 17:51:10 GMT"
-    },
-    {
-      "title": "Eisenkot promises ‘firm action’ after more violent protests by Netanyahu supporters",
-      "summary": "<p>Demonstrators clashed with police after ex-leader told them to keep protesting till new Israeli government falls</p><p>Israel’s new prime minister, Gadi Eisenkot, has pledged “firm action against those who resort to violence, injure people and engage in dangerous incitement” after a new night of ",
-      "source": "The Guardian — Middle East",
-      "link": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
-      "importance": "medium",
-      "pubDate": "Sun, 27 Dec 2026 17:13:32 GMT"
-    },
-    {
-      "title": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
-      "summary": "The funeral comes after Israel's military assassinated Hezbollah's top military commander in an air strike to the south of Beirut.",
-      "source": "BBC Middle East",
-      "link": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&amp;at_campaign=rss",
-      "importance": "medium",
-      "pubDate": "Sun, 27 Dec 2026 16:40:24 GMT"
-    },
-    {
-      "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-      "summary": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
-      "source": "BBC Middle East",
-      "link": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&amp;at_campaign=rss",
-      "importance": "medium",
-      "pubDate": "Sun, 27 Dec 2026 12:01:12 GMT"
-    },
-    {
-      "title": "Beirut flights to resume after street protests stopped air travel",
-      "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
-      "source": "BBC Middle East",
-      "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&amp;at_campaign=rss",
-      "importance": "medium",
-      "pubDate": "Sun, 27 Dec 2026 09:18:03 GMT"
-    },
-    {
-      "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-      "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-      "source": "BBC Middle East",
-      "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&amp;at_campaign=rss",
-      "importance": "medium",
-      "pubDate": "Sun, 27 Dec 2026 09:13:58 GMT"
     }
   ]
 }
