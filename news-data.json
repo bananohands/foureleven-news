@@ -1,17 +1,113 @@
 {
-  "generated": "2026-12-31T18:19:12.367Z",
-  "date": "Thursday, December 31, 2026",
+  "generated": "2027-01-01T18:39:13.613Z",
+  "date": "Friday, January 1, 2027",
   "storyCount": 25,
   "feedsChecked": 7,
   "feedsSucceeded": 7,
   "stories": [
     {
-      "title": "2026 in review: Wars, elections and the year’s biggest stories",
-      "summary": "From the US raid in Venezuela to its strike on Cuba, the war involving Iran, ongoing genocide in Gaza and the Ukraine.",
+      "title": "Government accuses Houthis of shelling mosque in Yemen’s Taiz",
+      "summary": "Yemen’s army says it has launched a counterattack in Mashraa and Hadnan, in the mountains overlooking Taiz.",
       "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/2026-year-in-review-biggest-world-news-stories?traffic_source=rss",
+      "link": "https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz?traffic_source=rss",
       "importance": "medium",
-      "pubDate": "Thu, 31 Dec 2026 17:06:28 +0000"
+      "pubDate": "Fri, 01 Jan 2027 18:19:04 +0000"
+    },
+    {
+      "title": "Two Palestinian children injured during Israeli settler attack in West Bank",
+      "summary": "Palestine Red Crescent Society says small children sustained injuries after being pepper-sprayed by Israeli settlers.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2027/1/1/two-palestinian-children-injured-during-israeli-settler-attack-in-west-bank?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Fri, 01 Jan 2027 17:06:40 +0000"
+    },
+    {
+      "title": "Israeli tanks advance in southern Syria on first day of 2027",
+      "summary": "Israeli tanks advanced into the Wadi al-Raqad area of Daraa on the first day of 2027",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/israeli-tanks-advance-in-southern-syria-on-first-day-of-2027?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Fri, 01 Jan 2027 16:47:45 +0000"
+    },
+    {
+      "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+      "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+      "source": "BBC Middle East",
+      "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&amp;at_campaign=rss",
+      "importance": "medium",
+      "pubDate": "Fri, 01 Jan 2027 16:22:45 GMT"
+    },
+    {
+      "title": "Israeli strikes in Gaza kill at least 18 Palestinians",
+      "summary": "<p>Seven members of one family killed in strikes in Gaza City, while settlers clash with soldiers in West Bank</p><p>Israeli strikes in Gaza have killed at least 18 Palestinians officials in the devastated territory have said, in the bloodiest single day since the government of Gadi Eisenkot took po",
+      "source": "The Guardian — Middle East",
+      "link": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
+      "importance": "medium",
+      "pubDate": "Fri, 01 Jan 2027 15:56:35 GMT"
+    },
+    {
+      "title": "Tens of thousands rally in Istanbul in support of Palestine",
+      "summary": "Fourth New Year's Day rally in Turkiye calls for end to Israel's genocidal war in Gaza.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2027/1/1/tens-of-thousands-rally-in-istanbul-in-support-of-palestine?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Fri, 01 Jan 2027 15:14:24 +0000"
+    },
+    {
+      "title": "Doctors Without Borders calls out Israel’s UNICEF board appointment",
+      "summary": "Doctors Without Borders President Isabelle Defourny has criticised Israel's appointment to UNICEF's executive board.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/doctors-without-borders-calls-out-israels-unicef-board-appointment?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Fri, 01 Jan 2027 14:51:36 +0000"
+    },
+    {
+      "title": "Lebanon says 24 soldiers, security personnel, wounded by protesters",
+      "summary": "Lebanese army says two people were arrested in connection with Thursday's Hezbollah protests in Beirut.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2027/1/1/lebanon-says-24-soldiers-security-personnel-wounded-by-protesters?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Fri, 01 Jan 2027 14:47:35 +0000"
+    },
+    {
+      "title": "Hundreds of thousands march in Istanbul in solidarity with Gaza",
+      "summary": "Hundreds of thousands of people gathered in Istanbul on New Year’s Day to demand an end to Israel’s war on Gaza.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/hundreds-of-thousands-march-in-istanbul-in-solidarity-with-gaza-2?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Fri, 01 Jan 2027 13:54:17 +0000"
+    },
+    {
+      "title": "Iran to host meeting with five regional countries: Why it matters",
+      "summary": "Qatar’s Emir spoke with Trump on Thursday as Washington sent mixed messages about renewed strikes on Iran.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Fri, 01 Jan 2027 13:20:02 +0000"
+    },
+    {
+      "title": "New Year attacks kill seven relatives of Al Jazeera reporter in Gaza",
+      "summary": "Israel killed at least 17 people in Gaza as 2027 began, including 7 relatives of Al Jazeera reporter Ibrahim al-Khalili.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-attacks-kill-seven-relatives-of-al-jazeera-reporter-in-gaza?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Fri, 01 Jan 2027 12:54:02 +0000"
+    },
+    {
+      "title": "Russia bookends ceasefires with attacks so Ukraine gets no respite",
+      "summary": "Russia chooses its targets strategically to ensure that civilians and soldiers get no relief, Ukrainian authorities say.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2027/1/1/russia-bookends-ceasefires-with-attacks-so-ukraine-gets-no-respite?traffic_source=rss",
+      "importance": "medium",
+      "pubDate": "Fri, 01 Jan 2027 12:52:59 +0000"
+    },
+    {
+      "title": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
+      "summary": "There is growing uncertainty that diplomatic talks will help prevent another escalation between Iran and the U.S. And, NPR international correspondents weigh in on what to keep an eye on this year.",
+      "source": "NPR World",
+      "link": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
+      "importance": "medium",
+      "pubDate": "Fri, 01 Jan 2027 07:23:19 -0500"
     },
     {
       "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
@@ -22,44 +118,12 @@
       "pubDate": "Thu, 31 Dec 2026 17:05:15 GMT"
     },
     {
-      "title": "Al Jazeera staff honour colleague killed in Sudan drone strike",
-      "summary": "Al Jazeera staff have paid tribute to cameraman Eltayib Hassan, who was killed in a drone strike on a hotel in Gedaref,",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-al-jazeera-cameraman-killed-sudan-drone-strike?traffic_source=rss",
-      "importance": "medium",
-      "pubDate": "Thu, 31 Dec 2026 16:12:15 +0000"
-    },
-    {
       "title": "Gaza’s children have lost more than any child should – but what can we do? I say we give them an education | Gordon Brown",
       "summary": "<p>Britain’s Sure Start model of early-years centres might allow children to recapture their childhoods. But it’s a big task and will need funding</p><p>Five-year-old Kawthar has spent almost all of her first years moving from one unsafe refuge in Gaza to another in an attempt by her family to dodge",
       "source": "The Guardian — Middle East",
       "link": "https://www.theguardian.com/commentisfree/2026/dec/31/gaza-children-education-britain-sure-start-gordon-brown",
       "importance": "medium",
       "pubDate": "Thu, 31 Dec 2026 16:00:01 GMT"
-    },
-    {
-      "title": "MSF France president calls Israel’s UNICEF board seat ‘unacceptable’",
-      "summary": "Isabelle Defourny says the appointment contradicts the UN's mission, as Israel prepares to begin yearlong term.",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/31/msf-france-president-calls-israels-unicef-board-seat-unacceptable?traffic_source=rss",
-      "importance": "medium",
-      "pubDate": "Thu, 31 Dec 2026 15:49:08 +0000"
-    },
-    {
-      "title": "Palestinian-American detained by Israel on hunger strike, says family",
-      "summary": "Hatem Mohtaseb's family have had no contact with him since Sunday and say they have been left in the dark.",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/31/palestinian-american-detained-by-israel-on-hunger-strike-says-family?traffic_source=rss",
-      "importance": "medium",
-      "pubDate": "Thu, 31 Dec 2026 15:44:30 +0000"
-    },
-    {
-      "title": "Iraq to Sudan: 27 Al Jazeera journalists killed since 1996",
-      "summary": "Iraq to Sudan: 27 Al Jazeera journalists killed since 1996",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/iraq-to-sudan-27-al-jazeera-journalists-killed-since-1996?traffic_source=rss",
-      "importance": "medium",
-      "pubDate": "Thu, 31 Dec 2026 13:48:53 +0000"
     },
     {
       "title": "Palestinian-American goes on hunger strike in Israeli detention",
@@ -70,14 +134,6 @@
       "pubDate": "Thu, 31 Dec 2026 13:24:24 GMT"
     },
     {
-      "title": "Yemeni parties demand UN action after Houthi attack kills two in Taiz",
-      "summary": "Political bloc says Houthi attack hit residential areas in besieged Taiz, killing two and wounding at least 47.",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/31/yemeni-parties-demand-un-action-after-houthi-attack-kills-two-in-taiz?traffic_source=rss",
-      "importance": "medium",
-      "pubDate": "Thu, 31 Dec 2026 12:59:41 +0000"
-    },
-    {
       "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
       "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
       "source": "BBC Middle East",
@@ -86,36 +142,12 @@
       "pubDate": "Thu, 31 Dec 2026 12:33:17 GMT"
     },
     {
-      "title": "Turkish football fans set to unite at New Year’s march for Gaza in Istanbul",
-      "summary": "Pro-Palestinian flags and banners have become a regular sight in Turkish stadiums amid Israel's genocidal war on Gaza.",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/sports/2026/12/31/turkish-football-fans-set-to-unite-at-new-years-march-for-gaza-in-istanbul?traffic_source=rss",
-      "importance": "medium",
-      "pubDate": "Thu, 31 Dec 2026 12:29:02 +0000"
-    },
-    {
-      "title": "Tehran says scientists assassinated: Israel’s history of killings in Iran",
-      "summary": "Assassinations mark the continuation of Israel’s covert operations, alongside open conflict.",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/31/iran-says-scientists-assassinated-how-israel-carried-out-killings-in-iran?traffic_source=rss",
-      "importance": "medium",
-      "pubDate": "Thu, 31 Dec 2026 12:12:55 +0000"
-    },
-    {
       "title": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack",
       "summary": "<p>Foreign minister says Iranian forces are more prepared for war than at any time since conflict began in February</p><p>Iran has said it is “locked and loaded” and ready to wage war if Donald Trump goes ahead with reported plans for a major attack to force Tehran back to the negotiating table on t",
       "source": "The Guardian — Middle East",
       "link": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
       "importance": "medium",
       "pubDate": "Thu, 31 Dec 2026 11:43:09 GMT"
-    },
-    {
-      "title": "Turkiye expects return to F-35 programme after removal of S-400s",
-      "summary": "Ankara says it expects US to lift sanctions, restrictions on Turkiye after Russia's S-400 systems left the country.",
-      "source": "Al Jazeera",
-      "link": "https://www.aljazeera.com/news/2026/12/31/turkiye-expects-return-to-f-35-programme-after-removal-of-s-400s?traffic_source=rss",
-      "importance": "medium",
-      "pubDate": "Thu, 31 Dec 2026 11:29:04 +0000"
     },
     {
       "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
@@ -172,38 +204,6 @@
       "link": "https://www.theguardian.com/world/2026/dec/30/israel-beitar-jerusalem-chants-fifa-complaint",
       "importance": "medium",
       "pubDate": "Wed, 30 Dec 2026 14:36:14 GMT"
-    },
-    {
-      "title": "Flydubai co-pilot to stand trial in UAE on hijacking and terrorism charges",
-      "summary": "The co-pilot is accused of planning to crash the plane, which was flying to Israel with more than 170 people on board.",
-      "source": "BBC Middle East",
-      "link": "https://www.bbc.co.uk/news/articles/ckwyydy89njyo?at_medium=RSS&amp;at_campaign=rss",
-      "importance": "medium",
-      "pubDate": "Wed, 30 Dec 2026 12:21:22 GMT"
-    },
-    {
-      "title": "Lebanon’s video game developers on a quest to remake their country",
-      "summary": "<p>A new generation hopes to kickstart a Lebanese indie games industry – and help the world discover more about their beleaguered nation</p><p>A fog rolls over Beirut. The city’s downtown, usually thronged with traffic and joggers, is empty. A streetlight flickers, a monster moans – something is rot",
-      "source": "The Guardian — Middle East",
-      "link": "https://www.theguardian.com/world/2026/dec/30/lebanon-video-game-developers-quest-remake-happily-never-after-al-zaim",
-      "importance": "medium",
-      "pubDate": "Wed, 30 Dec 2026 05:00:11 GMT"
-    },
-    {
-      "title": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim",
-      "summary": "<p>Death toll still rising since Gadi Eisenkot took power, with about 85 killed in airstrikes and shootings since 10 December</p><p>More than 75,000 Palestinians have been killed in Gaza since 2023, with about 85 people dying in airstrikes, bombardments and shootings since Israel’s new prime ministe",
-      "source": "The Guardian — Middle East",
-      "link": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
-      "importance": "medium",
-      "pubDate": "Tue, 29 Dec 2026 21:16:47 GMT"
-    },
-    {
-      "title": "‘Shut in that dark room, I lost track of time’: the women abducted and raped in revenge against Assad’s regime",
-      "summary": "<p>A Guardian investigation reveals systematic reprisals, sexual violence and efforts to convert women from the Alawite minority since the overthrow of the Syrian president in 2024</p><p>Sitting in a hidden location, Rana* has an inscrutable expression, her eyes turned towards some indefinite point ",
-      "source": "The Guardian — Middle East",
-      "link": "https://www.theguardian.com/global-development/2026/dec/29/women-kidnapped-raped-syria-alawite-minority-assad-regime",
-      "importance": "medium",
-      "pubDate": "Tue, 29 Dec 2026 05:00:40 GMT"
     }
   ]
 }
